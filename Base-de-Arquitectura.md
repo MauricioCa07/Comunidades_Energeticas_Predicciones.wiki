@@ -1,4 +1,3 @@
-## [Base de Arquitectura](archivos/base_arquitectura.md#base-de-arquitectura)
 - [1. Alcance](archivos/base_arquitectura.md#1-alcance)
 - [2. Descripción de los componentes](archivos/base_arquitectura.md#2-descripción-de-los-componentes)
 - [3. Dimensión del sistema](archivos/base_arquitectura.md#3-dimensión-del-sistema)
