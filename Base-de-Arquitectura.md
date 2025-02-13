@@ -1,0 +1,8 @@
+## [Base de Arquitectura](archivos/base_arquitectura.md#base-de-arquitectura)
+- [1. Alcance](archivos/base_arquitectura.md#1-alcance)
+- [2. Descripción de los componentes](archivos/base_arquitectura.md#2-descripción-de-los-componentes)
+- [3. Dimensión del sistema](archivos/base_arquitectura.md#3-dimensión-del-sistema)
+- [4. Requisitos no funcionales](archivos/base_arquitectura.md#4-requisitos-no-funcionales)
+- [5. Diagrama de clases](archivos/base_arquitectura.md#5-diagrama-de-clases)
+- [6. Diagrama de componentes del sistema](archivos/base_arquitectura.md#6-diagrama-de-componentes-del-sistema)
+  - [Diagrama de la arquitectura](archivos/base_arquitectura.md#diagrama-de-la-arquitectura)
