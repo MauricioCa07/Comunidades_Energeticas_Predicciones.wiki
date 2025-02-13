@@ -10,4 +10,21 @@ Como solución, se desarrollará un programa usando inteligencia artificial que,
 * Silvia Katheryn Cáceres Vásquez / skcaceresv@eafit.edu.co / UX (Experiencia de Usuario) 
 * Felipe Mendoza Giraldo / fmendozag@eafit.edu.co / Cliente/ Product Owner 
 
-# 1.3
+# 1.3 Público objetivo y contexto
+## Personas que interactúan con el sistema
+* Comunidades energéticas: Los usuarios pueden ser tanto consumidores y productores y son los que utilizan la aplicación ofreciendo energía y también utilizándola. 
+## Sistemas con los que interactúa el proyecto
+* Base de datos: Donde se almacenan los datos históricos de consumo energético y también los resultados de las predicciones. 
+* Modelo de inteligencia artificial: Se planea utilizar modelos de tiempo con transformadores como herramienta de IA. 
+* Interfaz de Usuario: Plataforma web y móvil en la que se tendrá una sección donde se pueda ver las predicciones. 
+
+# 1.4 Descripción del proceso de interacción
+En este caso se podrían contemplar 2 tipos de usuarios principales que se involucran con nuestra solución: 
+
+## Administrador del sistema
+Inicia sesión ingresando sus credenciales y accede al panel principal del sistema. También puede cargar y gestionar datos, además de subir y actualizar datos históricos de consumo energético. Puede configurar algunos parámetros de la IA y hacer actualizaciones periódicas del modelo. Puede consultar los reportes y dashboards que lance la IA, y a partir de ello realizar validaciones para asegurar la calidad de los resultados. 
+
+El administrador inicia accediendo a la pantalla de inicio de sesión, luego ingresa sus credenciales de usuario. Después de haber sido autenticado, se dirige al panel donde podrá visualizar todos los resultados y además, ver datos más confidenciales como el flujo de datos. 
+
+## Comunidad Energética
+Esta comunidad tiene como objetivo conocer y gestionar su consumo energético a futuro a partir de los resultados de la IA. Tendrán la capacidad de acceder a la aplicación y visualizar las predicciones y reportes, así mismo se contempla la posibilidad de visualizar gráficos y tendencias que le faciliten la comprensión de los datos lanzados por la IA. Finalmente recibirá recomendaciones y alertas según los resultados de las predicciones. El usuario al momento de ingresar a la página podrá acceder a un apartado en el menú donde exclusivamente se verán los resultados lanzados por la IA, junto con recomendaciones de esta. Por lo que el proceso es sumamente simple para el usuario objetivo de la aplicación. 
