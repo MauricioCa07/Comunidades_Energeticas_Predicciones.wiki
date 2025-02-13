@@ -28,3 +28,5 @@ El administrador inicia accediendo a la pantalla de inicio de sesión, luego ing
 
 ## Comunidad Energética
 Esta comunidad tiene como objetivo conocer y gestionar su consumo energético a futuro a partir de los resultados de la IA. Tendrán la capacidad de acceder a la aplicación y visualizar las predicciones y reportes, así mismo se contempla la posibilidad de visualizar gráficos y tendencias que le faciliten la comprensión de los datos lanzados por la IA. Finalmente recibirá recomendaciones y alertas según los resultados de las predicciones. El usuario al momento de ingresar a la página podrá acceder a un apartado en el menú donde exclusivamente se verán los resultados lanzados por la IA, junto con recomendaciones de esta. Por lo que el proceso es sumamente simple para el usuario objetivo de la aplicación. 
+
+# 1.5 Glosario de Términos
