@@ -14,8 +14,8 @@
 
 **Usabilidad y Accesibilidad:**
 * La interfaz de usuario debe ser accesible y de fácil entendimiento.
-       * El usuario debe poder acceder a reportes y gráficos sin necesidad de conocimientos técnicos avanzados.
-       * La aplicación debe ser completamente funcional en dispositivos móviles y navegadores modernos (Chrome, Firefox, Edge, Safari).
+* El usuario debe poder acceder a reportes y gráficos sin necesidad de conocimientos técnicos avanzados.
+* La aplicación debe ser completamente funcional en dispositivos móviles y navegadores modernos (Chrome, Firefox, Edge, Safari).
 
 **Mantenibilidad y Actualización:**
 * El sistema debe permitir actualizar el modelo de IA sin interrumpir el acceso a los usuarios.
