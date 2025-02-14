@@ -64,5 +64,6 @@ Esta comunidad tiene como objetivo conocer y gestionar su consumo energético a 
 |La técnica utilizada fue la de grupos de enfoque, usamos teams y hablamos entre todos para la planificación y se plasmó todo en un documento|
 |![36be3010-99ce-4041-9437-80c420707f65](https://github.com/user-attachments/assets/f747b316-e7e5-4c19-a158-5b410787d1c7)|
 
-
+# Sección 5: Prototipos Iniciales
+Link del prototipo inicial: https://www.figma.com/proto/jAyYfq4RTSr33wlUos0IdQ/Untitled?node-id=15-259&t=05UaWYKmm7prdxxP-1
 
