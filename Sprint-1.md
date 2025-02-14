@@ -32,18 +32,29 @@ Esta comunidad tiene como objetivo conocer y gestionar su consumo energético a 
 
 ## 1.5 Glosario de Términos
 
-*Ceiba: Empresa líder en el desarrollo de software a la medida que ofrece soluciones tecnológicas personalizadas que se adaptan a las necesidades específicas de la empresa.
-*Nodos prosumidores: El concepto de prosumidor se usa para referirse a los consumidores que toman un papel activo en la creación de productos de consumo y los servicios asociados. Es un individuo que no solo consume productos o servicios, sino que también participa activamente en su creación, promoción y mejora.
-*Comunidades Energéticas: Son formas de autoconsumo colectivo en el que los participantes se benefician de la energía que producen.
-*Consumo energético: Cantidad de energía utilizada por una comunidad, empresa o sistema en un período determinado.
-*Energía renovable: Energía obtenida de fuentes naturales que se regeneran a una velocidad mayor o igual a la de su consumo, como la solar, eólica o hidroeléctrica.
-*Optimización energética: Proceso de mejorar la eficiencia en el uso de la energía para reducir costos y minimizar el impacto ambiental.
-*Inteligencia artificial (IA): Rama de la informática que desarrolla algoritmos y modelos capaces de aprender y tomar decisiones basadas en datos.
-*Patrones de consumo: Tendencias y comportamientos en el uso de energía, identificados a partir de datos históricos.
-*Predicción energética: Proceso mediante el cual se estima el consumo futuro de energía con base en modelos matemáticos y datos históricos.
-*Sostenibilidad energética: Uso eficiente y responsable de los recursos energéticos para garantizar su disponibilidad a largo plazo sin comprometer el medio ambiente.
-*Configuración de la IA: Proceso de ajuste y personalización de los parámetros del modelo de inteligencia artificial para mejorar su desempeño en las predicciones.
-*Modelo de IA: Algoritmo entrenado con datos históricos que permite predecir patrones y generar reportes basados en el análisis de información.
+* Ceiba: Empresa líder en el desarrollo de software a la medida que ofrece soluciones tecnológicas personalizadas que se adaptan a las necesidades específicas de la empresa.
+
+* Nodos prosumidores: El concepto de prosumidor se usa para referirse a los consumidores que toman un papel activo en la creación de productos de consumo y los servicios asociados. Es un individuo que no solo consume productos o servicios, sino que también participa activamente en su creación, promoción y mejora.
+
+* Comunidades Energéticas: Son formas de autoconsumo colectivo en el que los participantes se benefician de la energía que producen.
+
+* Consumo energético: Cantidad de energía utilizada por una comunidad, empresa o sistema en un período determinado.
+
+* Energía renovable: Energía obtenida de fuentes naturales que se regeneran a una velocidad mayor o igual a la de su consumo, como la solar, eólica o hidroeléctrica.
+
+* Optimización energética: Proceso de mejorar la eficiencia en el uso de la energía para reducir costos y minimizar el impacto ambiental.
+
+* Inteligencia artificial (IA): Rama de la informática que desarrolla algoritmos y modelos capaces de aprender y tomar decisiones basadas en datos.
+
+* Patrones de consumo: Tendencias y comportamientos en el uso de energía, identificados a partir de datos históricos.
+
+* Predicción energética: Proceso mediante el cual se estima el consumo futuro de energía con base en modelos matemáticos y datos históricos.
+
+* Sostenibilidad energética: Uso eficiente y responsable de los recursos energéticos para garantizar su disponibilidad a largo plazo sin comprometer el medio ambiente.
+
+* Configuración de la IA: Proceso de ajuste y personalización de los parámetros del modelo de inteligencia artificial para mejorar su desempeño en las predicciones.
+
+* Modelo de IA: Algoritmo entrenado con datos históricos que permite predecir patrones y generar reportes basados en el análisis de información.
 
 
 # Sección 2: Determinación de necesidades
