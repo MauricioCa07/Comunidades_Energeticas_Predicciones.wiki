@@ -39,7 +39,8 @@ Producto Mínimo Viable (MVP):
 ## Módulo 1: Predicción del Consumo de Energía Eléctrica
 
 Este módulo analizará los patrones de consumo de energía, considerando días festivos y condiciones climáticas. Utilizará datos históricos para generar predicciones precisas y se actualizará mediante reentrenamiento periódico.
-### Componentes del Módulo 1:
+
+**Componentes del Módulo 1:**
 
 - recolección  de Datos:
   - Descripción: Recolecta y prepara datos históricos de consumo, clima y días festivos.
@@ -64,7 +65,8 @@ Este módulo analizará los patrones de consumo de energía, considerando días 
 ## Módulo 2: Predicción de la Producción de Energía
 
 Este módulo predecirá la producción de energía utilizando datos históricos y condiciones climáticas, considerando las capacidades de producción de cada usuario.
-Componentes del Módulo 2:
+
+**Componentes del Módulo 2:**
 
 - recolección de Datos:
   -Descripción: Recolecta datos de producción histórica y clima.
@@ -91,12 +93,12 @@ Componentes del Módulo 2:
 
 # 3. Dimensión del sistema
 
-### Eficiencia:
+**Eficiencia:**
 
 - Velocidad de respuesta: Las predicciones y gráficos deben mostrarse en menos de 3 segundos con un ancho de banda mínimo de 10 Mbps.
 - Capacidad de procesamiento: El sistema debe manejar al menos 500 usuarios simultáneos con una latencia máxima de 250 ms en el servidor.
 
-### Flexibilidad:
+**Flexibilidad:**
 
 - Actualización de modelos de predicción: Los modelos de predicción deben ajustarse en menos de 5 minutos tras la entrada de nuevos datos o cambios en condiciones climáticas.
 - Personalización de visualizaciones: Las gráficas y análisis deben adaptarse automáticamente según las preferencias del usuario.
