@@ -128,6 +128,10 @@ Este módulo predecirá la producción de energía utilizando datos históricos 
 * La aplicación debe contar con mecanismos de alerta en caso de inactividad o errores críticos.
 
 # 5. Diagrama de clases
+![image](https://github.com/user-attachments/assets/fc73865e-3f9e-4c62-9e86-fd2326626cf4)
+
+[Enlace al diagrama de clases](https://miro.com/welcomeonboard/aFI1UitiVkpRaGVzRStYWm5YSmtrQkN6Sjl0Y2JhZE9XMzJON0RVSXhrakdMRlkvRXREcEtvODRvQ0gyWGhCbzlRTW5TR0U0QXlDSnpwZzdpMHhXbGFQa3hiZEVlRy9tWkxYSjRUYTNoT1hieXpHT2lnSTVyQzhnYXhGVG5GOWFBd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=6773590866)
+
 # 6. Diagrama de componentes del sistema
 
 ![image](https://github.com/user-attachments/assets/230d0068-e564-4b9a-b68c-ec414b31a1c0)
