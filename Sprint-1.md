@@ -18,6 +18,9 @@ Como solución, se desarrollará un programa usando inteligencia artificial que,
 * Base de datos: Donde se almacenan los datos históricos de consumo energético y también los resultados de las predicciones. 
 * Modelo de inteligencia artificial: Se planea utilizar modelos de tiempo con transformadores como herramienta de IA. 
 * Interfaz de Usuario: Plataforma web y móvil en la que se tendrá una sección donde se pueda ver las predicciones. 
+![image](https://github.com/user-attachments/assets/2c69fa0c-b851-4948-a3c3-aa3fe5b74578)
+
+
 
 ## 1.4 Descripción del proceso de interacción
 En este caso se podrían contemplar 2 tipos de usuarios principales que se involucran con nuestra solución: 
@@ -99,7 +102,15 @@ Descripción: Reunión presencial, la técnica utilizada fue grupos de enfoque|
 
 # Sección 4: Sprint Backlog
 ![image](https://github.com/user-attachments/assets/9063c76b-0b11-435f-b3c6-230b100763ec)
+
 [Enlace spring backlog](https://miro.com/welcomeonboard/aFI1UitiVkpRaGVzRStYWm5YSmtrQkN6Sjl0Y2JhZE9XMzJON0RVSXhrakdMRlkvRXREcEtvODRvQ0gyWGhCbzlRTW5TR0U0QXlDSnpwZzdpMHhXbGFQa3hiZEVlRy9tWkxYSjRUYTNoT1hieXpHT2lnSTVyQzhnYXhGVG5GOWFBd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=6773590866)
 
 # Sección 5: Prototipos Iniciales
 Link del prototipo inicial: https://www.figma.com/proto/jAyYfq4RTSr33wlUos0IdQ/Untitled?node-id=15-259&t=05UaWYKmm7prdxxP-1
+
+# Diagramas de empatía
+![mapadeEmpatia](https://github.com/user-attachments/assets/cf62ec54-0fac-4a0d-b5c9-46342d6be4d8)
+
+***
+![image](https://github.com/user-attachments/assets/79763305-7ab7-4569-a1a6-731ec9f15588)
+
