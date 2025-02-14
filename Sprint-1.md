@@ -63,7 +63,38 @@ Esta comunidad tiene como objetivo conocer y gestionar su consumo energético a 
 |--------------------|
 |La técnica utilizada fue la de grupos de enfoque, usamos teams y hablamos entre todos para la planificación y se plasmó todo en un documento|
 |![36be3010-99ce-4041-9437-80c420707f65](https://github.com/user-attachments/assets/f747b316-e7e5-4c19-a158-5b410787d1c7)|
+|Tema tratado: Esta reunión se habló sobre como dividirnos el trabajo, aclaración de roles y días para reunirnos.|
+|Implicados en la sesión: Valentina, Mauro, Silvia Katheryn y Sebastián|
+
+|Sesión #2, 5/02/2025|
+|--------------------|
+|Descripción: Se habló con los clientes de manera presencial, por lo que e podría decir que la técnica utilizada fue entrevista.|
+|![Primera_Reunión_Cliente (1)](https://github.com/user-attachments/assets/c398946b-432a-4da0-b3c0-c389dc834ef8)|
+|Tema tratado: Se habló sobre lo que el cliente quiere en específico, sobre el cómo nos vamos a organizar, se habló sobre las reuniones semanales que son los jueves. En realidad, toda la información fue muy general por el hecho de que era nuestra primera reunión.|
+|Implicados en la sesión: Sebastián, Kathery, Mauro, Valentina, Felipe y Juan Pablo.|
+
+|Sesion #3, 11/02/2025|
+|---------------------|
+Descripción: Reunión presencial, la técnica utilizada fue grupos de enfoque|
+|![Tercera_Reunion](https://github.com/user-attachments/assets/2ef25a79-b4b3-45c5-b257-2445191e304e)|
+|Tema tratado: Nos reunimos para discutir sobre las historias de usuario, los mockups, el user story mapping y ponernos de acuerdo respecto a ciertos puntos del programa a desarrollar.|
+|Implicados en la sesión: Sebastián, Mauro, Valentina.|
+
+## 2.2 Exploración de antecedentes y aplicaciones similares
+
+|ENRG|Atlas Renewable Energy|Earth Science Analytics|
+|----|----------------------|-----------------------|
+|![image](https://github.com/user-attachments/assets/bb9f0694-33c8-4a7c-a50a-29dc83c9a503)|![image](https://github.com/user-attachments/assets/17acd774-169f-44cc-80ee-fac117be71f1)|![image](https://github.com/user-attachments/assets/071b4cf1-41e4-47c6-bf28-b115b6398955)|
+|Creada por Erco group, aqui los usuarios pueden acceder a análisis energéticos detallados, como la detección de anomalías, consumo base, comparativos de horas, entre otros. Cuenta con un sistema de notificaciones y alertas personalizadas, que informa a los usuarios sobre cualquier anomalía o situación relevante en tiempo real, esta funcionalidad permite tomar medidas rápidas y eficientes. Lo que diferencia a esta aplicación de la que nosotros estamos construyendo es que la de nosotros está más enfocada en predecir el consumo del cliente y sus consecuencias, en cambio, ENRG se enfoca en usar IA para analizar el consumo actual, que es algo que nosotros también podriamos hacer.|Emplea la IA principalmente en la operación y mantenimiento de sus plantas de energías renovables. Utilizan modelos predictivos basados en machine learning y deep learning para pronosticar la cantidad de energía que una planta eólica o solar podría generar, detectar fallas en los equipos y optimizar el rendimiento, asegurando el cumplimiento de los contratos de abastecimiento. Lo que diferencia a ATLAS de nuestra solución es que se enfocan en el mantenimiento de sus plantas usando IA, es decir, enfocada a su maquinaria, en cambio nosotros nos enfocamos más en el usuario objetivo de la aplicación.|Es una plataforma que ofrece herramientas geo científicas avanzadas impulsadas por la inteligencia artificial. EarthNET es su producto principal, el cual utiliza la nube y computación de alto rendimiento junto con IA para procesar grandes volúmenes de datos con alta precisión, lo que facilita la toma de decisiones en proyectos de energía limpia. Nosotros vamos es a analizar y predecir datos con la IA, mientras que ESA se centra en el procesamiento de datos con la ayuda de la IA para tener mejor precisión.|
+|[ENRG](https://apps.apple.com/co/app/enrg/id1483668731)|[Enlace a Atlas Renewable Energy](https://www.atlasrenewableenergy.com/)|[ESA](https://www.earthanalytics.ai/)|
+
+# Sección 3: User Story Mapping y Backlog del producto
+## 3.1 Story mapping
+![image](https://github.com/user-attachments/assets/7ae55c26-3842-40b8-b210-1b656d11eb68)
+
+[Enlace al user story mapping](https://miro.com/welcomeonboard/aFI1UitiVkpRaGVzRStYWm5YSmtrQkN6Sjl0Y2JhZE9XMzJON0RVSXhrakdMRlkvRXREcEtvODRvQ0gyWGhCbzlRTW5TR0U0QXlDSnpwZzdpMHhXbGFQa3hiZEVlRy9tWkxYSjRUYTNoT1hieXpHT2lnSTVyQzhnYXhGVG5GOWFBd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=6773590866)
+
+## 3.2 Backlog del produto
 
 # Sección 5: Prototipos Iniciales
 Link del prototipo inicial: https://www.figma.com/proto/jAyYfq4RTSr33wlUos0IdQ/Untitled?node-id=15-259&t=05UaWYKmm7prdxxP-1
-
