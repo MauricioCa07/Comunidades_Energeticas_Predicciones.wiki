@@ -132,4 +132,7 @@ Este módulo predecirá la producción de energía utilizando datos históricos 
 
 ![image](https://github.com/user-attachments/assets/230d0068-e564-4b9a-b68c-ec414b31a1c0)
 
-  - Diagrama de la arquitectura
+La arquitectura del sistema ha sido diseñada para garantizar escalabilidad, modularidad y eficiencia en el procesamiento de datos.
+La solución elegida se basa en un enfoque de componentes, que nos permite cumplir con todos los requisitos funcionales.
+
+
