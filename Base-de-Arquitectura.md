@@ -136,8 +136,9 @@ La arquitectura del sistema ha sido diseñada para garantizar escalabilidad, mod
 La solución elegida se basa en un enfoque de componentes independientes, que nos permite cumplir con todos los requisitos funcionales. Se divide en dos módulos principales: 
 - Modelo predictivo de consumo energético
 - Modelo predictivo de producción energética
-Cada modelo tiene su propia base de datos y será construido utilizando Python, TensorFlow y Keras.
 
+Cada modelo tiene su propia base de datos y será construido utilizando Python, TensorFlow y Keras.
+Tecnologías:
 - Python: Lenguaje versátil y ampliamente usado en ciencia de datos.
 - TensorFlow + Keras: Librerías para machine learning, ideales para tareas de predicción.
 - SQL: Base de datos estructurada que permite almacenar datos históricos de consumo y producción.
