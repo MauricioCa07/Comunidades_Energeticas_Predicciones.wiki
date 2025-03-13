@@ -56,6 +56,14 @@ Fortalezas: Uso de inteligencia artificial para análisis predictivo, integraci�
 Debilidades: Posible barrera de entrada para usuarios sin conocimientos técnicos, necesidad de acceso a datos en tiempo real para su funcionamiento óptimo.
 
 ### Objetivos a corto y largo plazo
+**A corto plazo:**<br>
+* Diseñar e innovar productos aplicados a energías renovables implementando tecnologías avanzadas y desarrollos de sistemas ciberfísicos e IoT
+* Incrementar la colaboración local, trabajando en conjunto con aproximadamente 20 empresas locales, generando soluciones prácticas para necesidades industriales inmediatas
+* Formar talento humano mediante apoyo a estudiantes de pregrado, maestrí y doctorado, apoyandolos en direcciones de trabajos académicos y tesis.
+<br>
+**A largo plazo:**<br>
+* Posicionarse como referente en innovación tecnológica y diseño a nivel internacional mediante contribuciones en desarrollo de productos sostenibles e integración tecnológica avanzada
+* Generar impactos significativos mediante proyectos innovadores que vinculen el diseño de productos con la sostenibilidad ambiental, social y económica
 
 ## Descripción del Negocio
 ### Historia y Antecedentes
@@ -67,6 +75,11 @@ El grupo ha generado un impacto significativo en la academia y la industria, con
 El grupo tiene como objetivo ampliar y mejorar el conocimiento en ingeniería de diseño para generar aportes significativos a la industria, la academia y la sociedad. Su enfoque se basa en la innovación de productos y sistemas, integrando el diseño con las necesidades de las personas, el medio ambiente y los procesos industriales.
 
 ### Valores
+* Excelencia
+* Responsabilidad social
+* Empatía
+* Respeto
+* Trabajo en equipo 
 
 ## Análisis del Mercado
 ### Investigación de mercado de energía solar en Colombia
