@@ -80,6 +80,8 @@ El grupo tiene como objetivo ampliar y mejorar el conocimiento en ingeniería de
 * Empatía
 * Respeto
 * Trabajo en equipo 
+<br>
+Estos valores sí que se presentan en la cultura empresarial, porque todos sus proyectos van en dirección a ellos, de hecho, sus objetivos hablan de sus valores también.
 
 ## Análisis del Mercado
 ### Investigación de mercado de energía solar en Colombia
@@ -102,7 +104,6 @@ Los principales usuarios de energía solar en Colombia incluyen:
 * Inversionistas y desarrolladores de proyectos solares, que buscan aprovechar incentivos fiscales y la creciente demanda de energías renovables.
 La creciente adopción de modelos de financiamiento innovadores, como el leasing solar y los contratos PPA (Power Purchase Agreement), está facilitando la expansión del mercado.
 
-
 ### Análisis de la competencia
 El mercado colombiano de energía solar cuenta con competidores clave en cada segmento:
 * Empresas de instalación y distribución: como Celsia, GreenYellow y Enlight, que lideran proyectos solares a nivel industrial.
@@ -112,6 +113,13 @@ Si bien el sector está en crecimiento, una de las principales barreras es el co
 
 
 ## Producto o Servicio
+### Descripción del Producto / Servicio
+
+### Propuesta de Valor
+
+### Ciclo de Vida del Producto
+
+
 
 ## Implementación
 
