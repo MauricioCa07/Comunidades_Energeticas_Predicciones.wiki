@@ -1,32 +1,22 @@
 # Actualización de la arquiteectura planteada
 La arquitectura tuvo un cambio importante, pues utilizamos flask para comunicar el backend y el frontend.
 ## Diagrama de clases
+<p align="center">
+<img src="https://github.com/user-attachments/assets/bc931078-bc11-4bf1-8a55-d6489bdb1390" alt="image">
+</p>
 
-# Backlog al dia
-
+## Diagrama de arquitectura de alto nivel
+<p align="center">
+<img src="https://github.com/user-attachments/assets/62299fc9-07ac-499c-969e-acfc1604d3ff" alt="image">
+</p>
 # Evidencias de las ceremonias
 
 # Primera versión del plan de negocios
-
-# Insumo de pruebas de usabilidad
-
-# Casos de pruebas diseñados y ejecutados
-
-# Reporte de errores
-
-# Checklist calidad del software
-
-
-
-
-
-
-
-# 1. Resumen ejecutivo
-## 1.1 Descripción del negocio
+## Resumen ejecutivo
+### Descripción del Negocio
 El Grupo de Investigación en Ingeniería de Diseño (GRID) es un equipo interdisciplinario que colabora con comunidades energéticas para afrontar el desafío de gestionar su consumo de energía de manera eficiente y sostenible. Aunque GRID ya proporciona herramientas para el seguimiento del consumo y de la generación energética, la ausencia de soluciones avanzadas para analizar estos patrones dificulta la optimización del uso de energías renovables. Por lo tanto, se desarrollarán dos modelos basados en inteligencia artificial: uno de consumo y otro de generación energética. A partir de datos históricos estos modelos permitirán predecir patrones futuros para mejorar la toma de decisiones energéticas, optimizar el uso de energía renovable, reducir costos y contribuir a la sostenibilidad.
 
-## 1.2 Fundadores/Equipo de gestión
+### Fundadores/Equipo de gestión
 El equipo está compuesto por estudiantes con habilidades complementarias:
 
 * Valentina Giraldo Noreña: Diseñadora de producto y tester.
@@ -40,7 +30,7 @@ Además, se cuenta con la orientación, mentoría y participación de personas c
 
 Cada miembro aporta experiencia clave en diseño, desarrollo, metodologías ágiles y experiencia de usuario para garantizar el éxito del proyecto.
 
-## 1.3 Productos/Servicios
+### Productos/Servicios
 El software desarrollado es una herramienta basada en inteligencia artificial, diseñada para analizar patrones de consumo y generación energética. Su diferenciación esta enfocada en la aplicación de análisis avanzado de datos para optimizar la distribución y el consumo de energía renovable en comunidades energéticas.
 Algunas de sus características clave incluyen:
 * Optimización basada en IA: A través del procesamiento de datos en tiempo real, el sistema identifica patrones de consumo y generación para sugerir estrategias que maximicen la eficiencia energética.
@@ -51,26 +41,48 @@ El sistema está diseñado para responder a las exigencias del sector energétic
 * Enfoque en sostenibilidad y eficiencia: La herramienta no solo optimiza el consumo energético, sino que también contribuye a reducir la huella de carbono, un factor clave en el mercado actual.
 * Facilidad de uso y accesibilidad: Usa una interfaz intuitiva y funciones automatizadas que permite a cualquier usuario aprovechar su potencial sin necesidad de conocimientos técnicos avanzados.
 
-
-## 1.4 Mercado Objetivo 
+### Mercado Objetivo 
 El software está diseñado para comunidades energéticas, empresas y usuarios individuales interesados en la optimización del consumo de energía renovable.
 Se dirige a sectores con alta demanda de eficiencia energética, incluyendo industrias, hogares sostenibles y productores de energía.
 
-## 1.5 Competencia 
+### Competencia 
 Se identificaron otras plataformas de gestión energética, softwares de monitoreo de consumo y sistemas de distribución inteligente.
 Fortalezas: Uso de inteligencia artificial para análisis predictivo, integración con múltiples fuentes de energía y una interfaz intuitiva.
 Debilidades: Posible barrera de entrada para usuarios sin conocimientos técnicos, necesidad de acceso a datos en tiempo real para su funcionamiento óptimo.
 
-## 1.6 Objetivos a corto y largo plazo
+### Competencia 
+Se identificaron otras plataformas de gestión energética, softwares de monitoreo de consumo y sistemas de distribución inteligente.
+Fortalezas: Uso de inteligencia artificial para análisis predictivo, integración con múltiples fuentes de energía y una interfaz intuitiva.
+Debilidades: Posible barrera de entrada para usuarios sin conocimientos técnicos, necesidad de acceso a datos en tiempo real para su funcionamiento óptimo.
 
-# 2. Descripción del negocio
-## 2.1 Historia y Antecedentes
+### Objetivos a corto y largo plazo
+
+## Descripción del Negocio
+### Historia y Antecedentes
 El Grupo de Investigación en Ingeniería de Diseño (GRID) pertenece al “Programa de Calidad y Desarrollo Tecnológico Industrial” del área de “Ingenierías” del Minciencias (Ministerio de Ciencia, Tecnología e Innovación de Colombia).
 Desde su fundación, el grupo ha trabajado en la integración de metodologías de diseño, innovación, y desarrollo tecnológico, combinando la investigación con la formación superior (máster y doctorado). A lo largo de los años, ha logrado consolidarse como un referente en diversas áreas, incluyendo movilidad sostenible, aplicaciones de energías renovables, modelado y simulación, CAD/CAE/PLM, mecatrónica, desarrollo de productos, ingeniería inversa, realidad virtual y aumentada, y nanomateriales.
 El grupo ha generado un impacto significativo en la academia y la industria, con más de 140 artículos en revistas, 210 ponencias en congresos, 45 libros y capítulos de libros, y 30 productos tecnológicos (patentes, diseños industriales, prototipos, etc.). También ha establecido alianzas con aproximadamente 20 empresas locales, contribuyendo a la innovación y el desarrollo tecnológico en Colombia.
 
-## 2.2 Misión y visión
-Misión: El grupo tiene como objetivo ampliar y mejorar el conocimiento en ingeniería de diseño para generar aportes significativos a la industria, la academia y la sociedad. Su enfoque se basa en la innovación de productos y sistemas, integrando el diseño con las necesidades de las personas, el medio ambiente y los procesos industriales.
+### Misión y visión
+El grupo tiene como objetivo ampliar y mejorar el conocimiento en ingeniería de diseño para generar aportes significativos a la industria, la academia y la sociedad. Su enfoque se basa en la innovación de productos y sistemas, integrando el diseño con las necesidades de las personas, el medio ambiente y los procesos industriales.
+
+### Valores
+
+## Análisis del Mercado
+
+## Producto o Servicio
+
+## Implementación
+
+## Riesgos y Contingencias
+
+# Insumo de pruebas de usabilidad
+
+# Casos de pruebas diseñados y ejecutados
+
+# Reporte de errores
+
+# Checklist calidad del software
 
 
 # 3. Análisis de mercado
