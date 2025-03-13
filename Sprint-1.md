@@ -4,13 +4,17 @@ La arquitectura tuvo un cambio importante, pues utilizamos flask para comunicar 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/bc931078-bc11-4bf1-8a55-d6489bdb1390" alt="image">
 </p>
+<br>
 
 ## Diagrama de arquitectura de alto nivel
 <p align="center">
 <img src="https://github.com/user-attachments/assets/62299fc9-07ac-499c-969e-acfc1604d3ff" alt="image">
 </p>
+<br>
 
 # Evidencias de las ceremonias
+
+<br>
 
 # Primera versión del plan de negocios
 ## Resumen ejecutivo
@@ -51,11 +55,6 @@ Se identificaron otras plataformas de gestión energética, softwares de monitor
 Fortalezas: Uso de inteligencia artificial para análisis predictivo, integración con múltiples fuentes de energía y una interfaz intuitiva.
 Debilidades: Posible barrera de entrada para usuarios sin conocimientos técnicos, necesidad de acceso a datos en tiempo real para su funcionamiento óptimo.
 
-### Competencia 
-Se identificaron otras plataformas de gestión energética, softwares de monitoreo de consumo y sistemas de distribución inteligente.
-Fortalezas: Uso de inteligencia artificial para análisis predictivo, integración con múltiples fuentes de energía y una interfaz intuitiva.
-Debilidades: Posible barrera de entrada para usuarios sin conocimientos técnicos, necesidad de acceso a datos en tiempo real para su funcionamiento óptimo.
-
 ### Objetivos a corto y largo plazo
 
 ## Descripción del Negocio
@@ -71,10 +70,10 @@ El grupo tiene como objetivo ampliar y mejorar el conocimiento en ingeniería de
 
 ## Análisis del Mercado
 ### Investigación de mercado de energía solar en Colombia
-**Profundidad y amplitud de la investigación**
+* **Profundidad y amplitud de la investigación:**
 El mercado de energía solar en Colombia ha experimentado un crecimiento acelerado en los últimos años, impulsado por políticas gubernamentales de transición energética y la reducción en los costos de tecnologías fotovoltaicas. Se proyecta que la energía solar fotovoltaica crecerá a una tasa anual compuesta (TAC) del 15 % entre 2024 y 2034, consolidándose como una de las fuentes renovables más prometedoras en el país.
-Colombia, con un potencial solar de 4.5 kWh/m²/día, es uno de los mercados más atractivos en América Latina para la inversión en energía solar, especialmente en regiones como La Guajira y el Caribe, donde la irradiación es significativamente alta.
-**Fuentes confiables y actualizadas**
+Colombia, con un potencial solar de 4.5 kWh/m²/día, es uno de los mercados más atractivos en América Latina para la inversión en energía solar, especialmente en regiones como La Guajira y el Caribe, donde la irradiación es significativamente alta.<br>
+* **Fuentes confiables y actualizadas:**
 Los datos provienen de informes de la Unidad de Planeación Minero Energética (UPME), el Ministerio de Minas y Energía de Colombia, así como de estudios del Banco Interamericano de Desarrollo (BID) y consultoras especializadas en energía renovable.
 
 ### Segmentación del mercado
