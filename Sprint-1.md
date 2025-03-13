@@ -9,6 +9,7 @@ La arquitectura tuvo un cambio importante, pues utilizamos flask para comunicar 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/62299fc9-07ac-499c-969e-acfc1604d3ff" alt="image">
 </p>
+
 # Evidencias de las ceremonias
 
 # Primera versión del plan de negocios
@@ -69,6 +70,34 @@ El grupo tiene como objetivo ampliar y mejorar el conocimiento en ingeniería de
 ### Valores
 
 ## Análisis del Mercado
+### Investigación de mercado de energía solar en Colombia
+**Profundidad y amplitud de la investigación**
+El mercado de energía solar en Colombia ha experimentado un crecimiento acelerado en los últimos años, impulsado por políticas gubernamentales de transición energética y la reducción en los costos de tecnologías fotovoltaicas. Se proyecta que la energía solar fotovoltaica crecerá a una tasa anual compuesta (TAC) del 15 % entre 2024 y 2034, consolidándose como una de las fuentes renovables más prometedoras en el país.
+Colombia, con un potencial solar de 4.5 kWh/m²/día, es uno de los mercados más atractivos en América Latina para la inversión en energía solar, especialmente en regiones como La Guajira y el Caribe, donde la irradiación es significativamente alta.
+**Fuentes confiables y actualizadas**
+Los datos provienen de informes de la Unidad de Planeación Minero Energética (UPME), el Ministerio de Minas y Energía de Colombia, así como de estudios del Banco Interamericano de Desarrollo (BID) y consultoras especializadas en energía renovable.
+
+### Segmentación del mercado
+El mercado de energía solar en Colombia se divide en tres segmentos principales:
+* Sector residencial: hogares interesados en reducir su factura eléctrica y adoptar soluciones sostenibles.
+* Sector comercial e industrial: empresas que buscan eficiencia energética y reducción de costos operativos mediante sistemas solares de autoconsumo.
+* Grandes proyectos y generación distribuida: parques solares y proyectos a gran escala que abastecen la red eléctrica nacional.
+
+### Clientes objetivo
+Los principales usuarios de energía solar en Colombia incluyen:
+* Hogares y comunidades rurales, que buscan alternativas ante los costos de la electricidad o la falta de acceso a la red.
+* Empresas e industrias, interesadas en reducir su huella de carbono y mejorar su eficiencia energética.
+* Inversionistas y desarrolladores de proyectos solares, que buscan aprovechar incentivos fiscales y la creciente demanda de energías renovables.
+La creciente adopción de modelos de financiamiento innovadores, como el leasing solar y los contratos PPA (Power Purchase Agreement), está facilitando la expansión del mercado.
+
+
+### Análisis de la competencia
+El mercado colombiano de energía solar cuenta con competidores clave en cada segmento:
+* Empresas de instalación y distribución: como Celsia, GreenYellow y Enlight, que lideran proyectos solares a nivel industrial.
+* Fabricantes de paneles y equipos: como Trina Solar, Canadian Solar y Jinko Solar, que proveen tecnología al mercado local.
+* Proyectos de generación a gran escala: con actores como Enel Green Power y EPM desarrollando parques solares conectados a la red.
+Si bien el sector está en crecimiento, una de las principales barreras es el costo inicial de instalación para usuarios residenciales y pequeñas empresas. 
+
 
 ## Producto o Servicio
 
@@ -83,34 +112,5 @@ El grupo tiene como objetivo ampliar y mejorar el conocimiento en ingeniería de
 # Reporte de errores
 
 # Checklist calidad del software
-
-
-# 3. Análisis de mercado
-## 3.1 Investigación de mercado de energía solar en Colombia
-Profundidad y amplitud de la investigación
-El mercado de energía solar en Colombia ha experimentado un crecimiento acelerado en los últimos años, impulsado por políticas gubernamentales de transición energética y la reducción en los costos de tecnologías fotovoltaicas. Se proyecta que la energía solar fotovoltaica crecerá a una tasa anual compuesta (TAC) del 15 % entre 2024 y 2034, consolidándose como una de las fuentes renovables más prometedoras en el país.
-Colombia, con un potencial solar de 4.5 kWh/m²/día, es uno de los mercados más atractivos en América Latina para la inversión en energía solar, especialmente en regiones como La Guajira y el Caribe, donde la irradiación es significativamente alta.
-Fuentes confiables y actualizadas
-Los datos provienen de informes de la Unidad de Planeación Minero Energética (UPME), el Ministerio de Minas y Energía de Colombia, así como de estudios del Banco Interamericano de Desarrollo (BID) y consultoras especializadas en energía renovable.
-
-## 3.2  Segmentación del mercado
-El mercado de energía solar en Colombia se divide en tres segmentos principales:
-* Sector residencial: hogares interesados en reducir su factura eléctrica y adoptar soluciones sostenibles.
-* Sector comercial e industrial: empresas que buscan eficiencia energética y reducción de costos operativos mediante sistemas solares de autoconsumo.
-* Grandes proyectos y generación distribuida: parques solares y proyectos a gran escala que abastecen la red eléctrica nacional.
-
-## 3.3 Clientes objetivo
-Los principales usuarios de energía solar en Colombia incluyen:
-* Hogares y comunidades rurales, que buscan alternativas ante los costos de la electricidad o la falta de acceso a la red.
-* Empresas e industrias, interesadas en reducir su huella de carbono y mejorar su eficiencia energética.
-* Inversionistas y desarrolladores de proyectos solares, que buscan aprovechar incentivos fiscales y la creciente demanda de energías renovables.
-La creciente adopción de modelos de financiamiento innovadores, como el leasing solar y los contratos PPA (Power Purchase Agreement), está facilitando la expansión del mercado.
-
-## 3.4 Análisis de la competencia
-El mercado colombiano de energía solar cuenta con competidores clave en cada segmento:
-* Empresas de instalación y distribución: como Celsia, GreenYellow y Enlight, que lideran proyectos solares a nivel industrial.
-* Fabricantes de paneles y equipos: como Trina Solar, Canadian Solar y Jinko Solar, que proveen tecnología al mercado local.
-* Proyectos de generación a gran escala: con actores como Enel Green Power y EPM desarrollando parques solares conectados a la red.
-Si bien el sector está en crecimiento, una de las principales barreras es el costo inicial de instalación para usuarios residenciales y pequeñas empresas. 
 
 
