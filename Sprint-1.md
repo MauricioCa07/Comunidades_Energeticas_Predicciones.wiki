@@ -1,3 +1,27 @@
+# Actualización de la arquiteectura planteada
+La arquitectura tuvo un cambio importante, pues utilizamos flask para comunicar el backend y el frontend.
+## Diagrama de clases
+
+# Backlog al dia
+
+# Evidencias de las ceremonias
+
+# Primera versión del plan de negocios
+
+# Insumo de pruebas de usabilidad
+
+# Casos de pruebas diseñados y ejecutados
+
+# Reporte de errores
+
+# Checklist calidad del software
+
+
+
+
+
+
+
 # 1. Resumen ejecutivo
 ## 1.1 Descripción del negocio
 El Grupo de Investigación en Ingeniería de Diseño (GRID) es un equipo interdisciplinario que colabora con comunidades energéticas para afrontar el desafío de gestionar su consumo de energía de manera eficiente y sostenible. Aunque GRID ya proporciona herramientas para el seguimiento del consumo y de la generación energética, la ausencia de soluciones avanzadas para analizar estos patrones dificulta la optimización del uso de energías renovables. Por lo tanto, se desarrollarán dos modelos basados en inteligencia artificial: uno de consumo y otro de generación energética. A partir de datos históricos estos modelos permitirán predecir patrones futuros para mejorar la toma de decisiones energéticas, optimizar el uso de energía renovable, reducir costos y contribuir a la sostenibilidad.
