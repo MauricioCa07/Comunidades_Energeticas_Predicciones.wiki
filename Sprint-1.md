@@ -175,35 +175,33 @@ Además de una buena arquitectura y modelos para la eficiencia del servicio, lo 
 * se puede migrar de CSV estáticos a una base de datos o pipeline automatizado que capture datos en tiempo real, de modo que el modelo pueda actualizarse de forma continua o semiautomática.  
 * Generar alertas cuando la eficiencia de los modelos no sea el esperado.  
 
-# Insumo de pruebas de usabilidad
-
-# Casos de pruebas diseñados y ejecutados
-# Casos de prueba para la Historia de Usuario 1 (Pronóstico de Consumo Energético)
+# Insumo de pruebas de usabilidad y casos de pruebas diseñados y ejecutados
+## Casos de prueba para la Historia de Usuario 1 (Pronóstico de Consumo Energético)
 
 | **ID**     | **Descripción**                                      | **Entrada**                          | **Esperado**                                     | **Resultado** |
 |-----------|--------------------------------------------------|--------------------------------|-------------------------------------------------|--------------|
-| TC-001    | Enviar datos históricos de consumo al modelo   | Datos históricos en JSON   | El modelo retorna predicciones cada 30 minutos | ✅       |
-| TC-002    | Enviar datos incompletos o corruptos           | Datos con valores nulos o mal formateados | El modelo devuelve un error bien manejado     | ✅      |
-| TC-003    | Verificar que la predicción tenga valores lógicos | Datos de prueba con valores esperados | Las predicciones siguen un patrón lógico     | ✅      |
+| TC-001    | Enviar datos históricos de consumo al modelo   | Datos históricos en JSON   | El modelo retorna predicciones cada 30 minutos |   ✅       |
+| TC-002    | Enviar datos incompletos o corruptos           | Datos con valores nulos o mal formateados | El modelo devuelve un error bien manejado     |   ✅      |
+| TC-003    | Verificar que la predicción tenga valores lógicos | Datos de prueba con valores esperados | Las predicciones siguen un patrón lógico     |   ✅      |
 
 ---
 
-# Casos de prueba para la Historia de Usuario 2 (Pronóstico de Generación de Energía)
+## Casos de prueba para la Historia de Usuario 2 (Pronóstico de Generación de Energía)
 
 | **ID**     | **Descripción**                                   | **Entrada**                                       | **Esperado**                                             | **Resultado** |
 |-----------|-----------------------------------------------|-------------------------------------------------|---------------------------------------------------------|--------------|
-| TC-004    | Enviar datos climáticos históricos al modelo  | Datos de temperatura, humedad, irradiación solar | Predicciones cada 5 min sobre clima y generación solar | ✅        |
-| TC-005    | Enviar datos climáticos sin irradiación solar | Datos incompletos                                | El modelo devuelve un error bien manejado               | ✅       |
-| TC-006    | Comparar predicciones con valores reales      | Datos históricos y valores reales               | Precisión dentro de un margen aceptable (>90%)         | ✅       |
+| TC-004    | Enviar datos climáticos históricos al modelo  | Datos de temperatura, humedad, irradiación solar | Predicciones cada 5 min sobre clima y generación solar |   ✅        |
+| TC-005    | Enviar datos climáticos sin irradiación solar | Datos incompletos                                | El modelo devuelve un error bien manejado               |   ✅       |
+| TC-006    | Comparar predicciones con valores reales      | Datos históricos y valores reales               | Precisión dentro de un margen aceptable (>90%)         |   ✅       |
 
 ---
 
-# Casos de prueba para la Historia de Usuario 3 (Dashboard de visualización)
+## Casos de prueba para la Historia de Usuario 3 (Dashboard de visualización)
 
 | **ID**     | **Descripción**                             | **Entrada**                  | **Esperado**                                         | **Resultado** |
 |-----------|-----------------------------------------|--------------------------|-------------------------------------------------|--------------|
-| TC-007    | Cargar la página y mostrar gráficos    | Usuario accede al dashboard | Se muestran gráficas de consumo y generación | ✅       |
-| TC-008    | Filtrar por un rango de horas         | Selección de rango en UI | Se actualizan los gráficos correctamente     | ✅        |
+| TC-007    | Cargar la página y mostrar gráficos    | Usuario accede al dashboard | Se muestran gráficas de consumo y generación |   ✅       |
+| TC-008    | Filtrar por un rango de horas         | Selección de rango en UI | Se actualizan los gráficos correctamente     |   ✅        |
 
 
 
