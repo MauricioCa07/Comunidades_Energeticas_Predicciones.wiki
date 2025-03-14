@@ -179,10 +179,12 @@ Además de una buena arquitectura y modelos para la eficiencia del servicio, lo 
 
 # Casos de pruebas diseñados y ejecutados
 ## Historias de usuario con criterios de aceptación  
-### Historia de usuario 1: Como usuario quiero un modelo de IA que pronostique el consumo energético para poder tomar decisiones de consumo más acertadas.
+### Historia de usuario 1: 
+Como usuario quiero un modelo de IA que pronostique el consumo energético para poder tomar decisiones de consumo más acertadas.
 * El modelo debe aceptar datos históricos de consumo y proveer predicciones en intervalos de 30 minutos.  
 
-### Historia de usuario 2: Como usuario quiero un modelo de IA que pronostique la generación de energía para utilizar más eficientemente los recursos.
+### Historia de usuario 2: 
+Como usuario quiero un modelo de IA que pronostique la generación de energía para utilizar más eficientemente los recursos.
 * El modelo debe aceptar datos históricos del clima y proveer predicciones en intervalos de 30 minutos sobre el clima y la generación solar.  
 
 ### Historia de usuario 3: Como cliente quiero ver de forma gráfica tanto mi consumo como mi generación energética.
