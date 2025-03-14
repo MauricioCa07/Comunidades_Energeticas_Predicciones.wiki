@@ -1,4 +1,4 @@
-# Actualización de la arquiteectura planteada
+# Actualización de la arquitectura planteada
 La arquitectura tuvo un cambio importante, pues utilizamos flask para comunicar el backend y el frontend.
 ## Diagrama de clases
 <p align="center">
@@ -178,6 +178,35 @@ Además de una buena arquitectura y modelos para la eficiencia del servicio, lo 
 # Insumo de pruebas de usabilidad
 
 # Casos de pruebas diseñados y ejecutados
+# Casos de prueba para la Historia de Usuario 1 (Pronóstico de Consumo Energético)
+
+| **ID**     | **Descripción**                                      | **Entrada**                          | **Esperado**                                     | **Resultado** |
+|-----------|--------------------------------------------------|--------------------------------|-------------------------------------------------|--------------|
+| TC-001    | Enviar datos históricos de consumo al modelo   | Datos históricos en JSON   | El modelo retorna predicciones cada 30 minutos | ✅       |
+| TC-002    | Enviar datos incompletos o corruptos           | Datos con valores nulos o mal formateados | El modelo devuelve un error bien manejado     | ✅      |
+| TC-003    | Verificar que la predicción tenga valores lógicos | Datos de prueba con valores esperados | Las predicciones siguen un patrón lógico     | ✅      |
+
+---
+
+# Casos de prueba para la Historia de Usuario 2 (Pronóstico de Generación de Energía)
+
+| **ID**     | **Descripción**                                   | **Entrada**                                       | **Esperado**                                             | **Resultado** |
+|-----------|-----------------------------------------------|-------------------------------------------------|---------------------------------------------------------|--------------|
+| TC-004    | Enviar datos climáticos históricos al modelo  | Datos de temperatura, humedad, irradiación solar | Predicciones cada 5 min sobre clima y generación solar | ✅        |
+| TC-005    | Enviar datos climáticos sin irradiación solar | Datos incompletos                                | El modelo devuelve un error bien manejado               | ✅       |
+| TC-006    | Comparar predicciones con valores reales      | Datos históricos y valores reales               | Precisión dentro de un margen aceptable (>90%)         | ✅       |
+
+---
+
+# Casos de prueba para la Historia de Usuario 3 (Dashboard de visualización)
+
+| **ID**     | **Descripción**                             | **Entrada**                  | **Esperado**                                         | **Resultado** |
+|-----------|-----------------------------------------|--------------------------|-------------------------------------------------|--------------|
+| TC-007    | Cargar la página y mostrar gráficos    | Usuario accede al dashboard | Se muestran gráficas de consumo y generación | ✅       |
+| TC-008    | Filtrar por un rango de horas         | Selección de rango en UI | Se actualizan los gráficos correctamente     | ✅        |
+
+
+
 ## Historias de usuario con criterios de aceptación  
 ### Historia de usuario 1: 
 Como usuario quiero un modelo de IA que pronostique el consumo energético para poder tomar decisiones de consumo más acertadas.
