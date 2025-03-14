@@ -61,6 +61,7 @@ Debilidades: Posible barrera de entrada para usuarios sin conocimientos técnico
 * Incrementar la colaboración local, trabajando en conjunto con aproximadamente 20 empresas locales, generando soluciones prácticas para necesidades industriales inmediatas
 * Formar talento humano mediante apoyo a estudiantes de pregrado, maestrí y doctorado, apoyandolos en direcciones de trabajos académicos y tesis.
 <br>
+
 **A largo plazo:**<br>
 * Posicionarse como referente en innovación tecnológica y diseño a nivel internacional mediante contribuciones en desarrollo de productos sostenibles e integración tecnológica avanzada
 * Generar impactos significativos mediante proyectos innovadores que vinculen el diseño de productos con la sostenibilidad ambiental, social y económica
@@ -114,16 +115,36 @@ Si bien el sector está en crecimiento, una de las principales barreras es el co
 
 ## Producto o Servicio
 ### Descripción del Producto / Servicio
+Nuestro producto es un sistema integral de predicción y monitoreo energético que combina:
+<br>
+*Un modelo de generación (predicción meteorológica) que estima variables climáticas (radiación solar, temperatura, humedad, etc.) y proyecta la posible producción de energía solar fotovoltaica.
+*Un modelo de consumo que pronostica la demanda energética en intervalos de tiempo regulares
+<br>
+Este sistema se despliega en un dashboard web que muestra los datos de generación y consumo. También ofrece gráficas y tablas comparativas para aprender la evolución de las variables climáticas, la producción de energía y el consumo energético.
+<br>
+Las características principales del modelo de predicción del clima es estimar variables como la temperatura, la radiación solar, la humedad, etc. Permitiendo así inferir la posible producción solar para la generación energética. El pronóstico de consumo, adiconalmente, pronostica la demanda eléctrica, brindando al usuario un panorama de su consumo energético futuro. También hay un panel de control o dashboard donde el usuario ve facilmente todos los datos presentados por los dos modelos.
 
 ### Propuesta de Valor
+* **Optimización de recursos:** Al tener una visión de la generación potencial y el consumo futuro, se pueden planificar acciones para usar la energía de manera más eficiente (por ejemplo, programar cargas en los horarios de mayor producción).<br>
+* **Reducción de costos:** Si el usuario puede alinear sus consumos con los momentos de mayor generación, disminuye la necesidad de comprar energía de la red en picos de demanda.<br>
+* **Información para la toma de decisiones:** El dashboard ofrece datos claros y proyectados, permitiendo evaluar inversiones (por ejemplo, añadir paneles solares, baterías, etc.) con base en escenarios simulados.<br>
+* **Facilidad de uso y personalización:** El usuario no necesita conocimientos profundos de IA; el sistema presenta los resultados de forma amigable y configurable.<br>
 
 ### Ciclo de Vida del Producto
-
+El ciclo de vida de este producto se divide en 3: <br>
+* **Desarrollo e implementación:** Entrenar los modelos de IA tanto de consumo como del clima, además, validar los modelos con conjuntos de prueba.<br>
+* **Lanzamiento y Operación:** El sistema se despliega en un servidor y se conecta a las fuentes de datos. La estrategia podría ser ofrecer capacitación y/o tutoriales a los usuarios para que tengan un mejor entendimiento de la sección de predicciones y sus funcionalidades.<br>
+* **Actualización y Mantenimiento:** Actualizar y reentrenar los modelos periodicamente. La estrategia podría ser mantener un canal de retroalimentación de los clientes, basado en qué tan acertados fueron los datos de predicción o en que tan utiles fueron. <br>
 
 
 ## Implementación
+### Cronograma
+### Hitos Clave
+### Recursos Necesarios
 
 ## Riesgos y Contingencias
+### Análisis de Riesgos
+### Estrategias de Contingencia
 
 # Insumo de pruebas de usabilidad
 
