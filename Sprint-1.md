@@ -220,8 +220,10 @@ Como cliente quiero ver de forma gráfica tanto mi consumo como mi generación e
 * El dashboard debe tener una gráfica (líneas o barras) que muestre la generación.  
 * El dashboard debe ser capaz de filtrar por tiempo.  
 
-# Reporte de errores
-
-# Checklist calidad del software
-
+# Reporte de errores y checklist calidad del software
+![image](https://github.com/user-attachments/assets/6606fb97-1532-405f-b3ce-dceb2f433f89)
+Nosotros decidimos trabajar con la herramienta de análisis de código estático ESLint, ya que es una herramienta ampliamente utilizada en la comunidad de desarrollo de JavaScript y el framework REACT. Su implementación en el proyecto aporta múltiples beneficios, tanto en la calidad del código como en la eficiencia del equipo de desarrollo. Permite detectar errores específicos como lo son: 
+- Importaciones incorrectas o dependencias no utilizadas.
+- Uso incorrecto del renderizado en servidor y cliente.
+- Manejo de enlaces (<Link>) y optimización.
 
