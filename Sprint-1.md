@@ -187,7 +187,8 @@ Como usuario quiero un modelo de IA que pronostique el consumo energético para 
 Como usuario quiero un modelo de IA que pronostique la generación de energía para utilizar más eficientemente los recursos.
 * El modelo debe aceptar datos históricos del clima y proveer predicciones en intervalos de 30 minutos sobre el clima y la generación solar.  
 
-### Historia de usuario 3: Como cliente quiero ver de forma gráfica tanto mi consumo como mi generación energética.
+### Historia de usuario 3:
+Como cliente quiero ver de forma gráfica tanto mi consumo como mi generación energética.
 * El dashboard debe tener una gráfica (líneas o barras) que muestre el consumo.  
 * El dashboard debe tener una gráfica (líneas o barras) que muestre la generación.  
 * El dashboard debe ser capaz de filtrar por tiempo.  
