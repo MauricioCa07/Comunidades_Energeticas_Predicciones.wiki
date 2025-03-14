@@ -139,16 +139,56 @@ El ciclo de vida de este producto se divide en 3: <br>
 
 ## Implementación
 ### Cronograma
+| Semana | Actividad / Tarea                                     | Objetivo / Resultado                                   |
+|-------:|:------------------------------------------------------|:--------------------------------------------------------|
+| **5**  | Recopilación de datos históricos de generación y consumo, exploración de modelos de IA | Contar con dataset completo para iniciar entrenamientos |
+| **6**  | Entrenamiento inicial del modelo de Consumo Energético   | Lograr un error bajo y analizar los resultados       |
+| **7**  | Entrenamiento inicial del modelo de Generación (Clima)   | Predecir la generación de energía a partir de las 7 variables objetivo a predecir en el clima|
+| **8**  | Integración de ambos modelos en el backend Flask y desarrollo de una interfaz web sencilla| Endpoint `/predict/weather` y `/predict/com` operativos |
+| **9**  | Refinamiento de ambos modelos y mejoramiento del código  | Lograr resultados mayores al 85% en lighthouse en todos los ambitos|
+| **10** | Integracion de fastAPI en vez de flask                   | Comunicar frontend y backend con fastAPI                |
+| **11** | Ajustes del frontend, siguiendo todas las recomendaciones hechas en clase| tener una vista agrdable e intuitiva    |
+| **12** | Desplegar la aplicación                                  | Tener la aplicación en la página real de GRID           |
+| **13** | Integrar los datos de los usuarios con el modelo de IA   | Aplicación lista para su uso                            |
+
 ### Hitos Clave
+* **Semana 6:** Entrenamiento inicial del modelo de Consumo Energético.  
+* **Semana 7:** Entrenamiento inicial del modelo de Generación (Clima).  
+* **Semana 10:** Migración del backend de Flask a FastAPI para mejorar la comunicación con el frontend.  
+* **Semana 13:** Integración de datos de usuarios en el sistema para personalizar las predicciones.  
+
 ### Recursos Necesarios
+Además de una buena arquitectura y modelos para la eficiencia del servicio, lo único que se podría considerar es el costo de una nube para subir allí los modelos y que se estén reentrenen cada cierto tiempo.  
 
 ## Riesgos y Contingencias
 ### Análisis de Riesgos
+* El primer riesgo es que la IA se sobrecargue, causando una predicción erronea, su impacto sería una deficiencia y pérdida de confiabilidad en la empresa GRID, lo cual es algo que se debe evitar, para ello es posible dar advertencias sobre el uso responsable de la IA, y que haya alguien que mantenga la IA con el pasar del tiempo.  
+* Otro riesgo es la integración que se planea hacer con FastAPI, pues toca cambiar muchas cosas del proyecto actual para lograr que funcione correctamente, el riesgo en este caso no es grande porque no afecta directamente a GRID.  
+* Si el servicio se vuelve muy popular, es necesario cambiar la arquitectura dependiendo del tráfico, sino se hace, entonces los tiempos de respuesta en las predicciones y el procesamiento en tiempo real pueden verse afectados, perjudicando tanto a GRID como a sus usuarios.  
+* Dependencia de datos históricos: Los modelos fueron entrenados con archivos csv, lo cual no es bueno en el tiempo, inevitablemente la precisión de los modelos va a disminuir, afectando a los usuarios de GRID.  
+
 ### Estrategias de Contingencia
+* Se puede monitoriar el CPU/GPU y la latencia del modelo, alertando así a el equipo de GRID si se detecta un pico inusual.  
+* Se puede contar con la posibilidad de replicar el servicio de predicción (por ejemplo, contenedores Docker en Kubernetes) para balancear la carga cuando aumente la demanda. Esto ya sería para futuros proyectos.  
+* Asignar a una persona o equipo la responsabilidad de revisar y actualizar los modelos, para que no se degraden con el tiempo.  
+* Desplegar el servicio en una plataforma que permita escalar horizontalmente.  
+* se puede migrar de CSV estáticos a una base de datos o pipeline automatizado que capture datos en tiempo real, de modo que el modelo pueda actualizarse de forma continua o semiautomática.  
+* Generar alertas cuando la eficiencia de los modelos no sea el esperado.  
 
 # Insumo de pruebas de usabilidad
 
 # Casos de pruebas diseñados y ejecutados
+## Historias de usuario con criterios de aceptación  
+### Historia de usuario 1: Como usuario quiero un modelo de IA que pronostique el consumo energético para poder tomar decisiones de consumo más acertadas.
+* El modelo debe aceptar datos históricos de consumo y proveer predicciones en intervalos de 30 minutos.  
+
+### Historia de usuario 2: Como usuario quiero un modelo de IA que pronostique la generación de energía para utilizar más eficientemente los recursos.
+* El modelo debe aceptar datos históricos del clima y proveer predicciones en intervalos de 30 minutos sobre el clima y la generación solar.  
+
+### Historia de usuario 3: Como cliente quiero ver de forma gráfica tanto mi consumo como mi generación energética.
+* El dashboard debe tener una gráfica (líneas o barras) que muestre el consumo.  
+* El dashboard debe tener una gráfica (líneas o barras) que muestre la generación.  
+* El dashboard debe ser capaz de filtrar por tiempo.  
 
 # Reporte de errores
 
