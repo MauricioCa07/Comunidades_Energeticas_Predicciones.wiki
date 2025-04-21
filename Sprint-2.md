@@ -14,9 +14,9 @@ Escribir un artículo comparando la precisión del modelo LSTM implementado con 
 ### Presentaciones académicas / industriales: 
 Si hay eventos locales / virtuales sobre energía sostenible aplicada a la IA, se prepararía una demo técnica mostrando la API y los resultados preliminares
 
-# Finanzas
+# 📌 Finanzas
 
-## Presupuesto pre-operación
+## 💰Presupuesto pre-operación
 
 |Rubros                               | Fuentes propias| Otras fuentes |total        | Notas                         |
 |-------------------------------------|----------------|---------------|-------------|-------------------------------|
@@ -31,9 +31,9 @@ Si hay eventos locales / virtuales sobre energía sostenible aplicada a la IA, s
 |Viajes                               | $0             | $0            | $0          | No se necesitan en el mvp     |
 |Total                                | $26,700,000    | $1,000,000    | $13,300,000 | costo total apra el mvp       |
 
-## Presupuesto de la operación
+## 💰Presupuesto de la operación
 
-### Costos fijos
+### 🫰🏼Costos fijos
 
 | Rubro     | Valor mensual |
 |-----------|---------------|
