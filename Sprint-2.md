@@ -1,16 +1,16 @@
 # Ceremonias
 
-# Estrategias de marketing y ventas
+# 📌Estrategias de marketing y ventas
 
-## Publico Objetivo:
+## 👨🏽Publico Objetivo:
 
 El público objetivo está conformado por las comunidades energéticas, y dentro de la misma comunidad se encuentran las personas que comercializan la energía y las personas que simplemente la consumen
 
-## Propuesta de valor:
+## 🫡Propuesta de valor:
 
 La optimización de recursos, como podría ser una simple batería. También la reducción de costos de compra de energía externa, la facilidad de la gestión de demanda y el poder hacer una planificación precisa del consumo y generación de energía.
 
-## Estrategias concretas:
+## 🚨Estrategias concretas:
 
 ### Marketing de contenidos
 
@@ -39,7 +39,7 @@ Si hay eventos locales / virtuales sobre energía sostenible aplicada a la IA, s
 
 ## 💰Presupuesto de la operación
 
-### 🫰🏼Costos fijos
+### Costos fijos
 
 | Rubro                  | Valor mensual |
 |------------------------|---------------|
@@ -56,19 +56,18 @@ Si hay eventos locales / virtuales sobre energía sostenible aplicada a la IA, s
 | Computo Cloud adicional         | $5,000                     |
 | Almacenamiento Cloud adicional  | $1,000                     |
 
-## Primer año de operación
+## 💹Primer año de operación
 
 ### Tipo de producto o servicio a ofrecer y valor de venta por unidad o cliente
 
 - **Producto/Servicio:** Acceso a predicciones de generación/consumo energético para comunidades energéticas
-
 - **Valor por unidad o cliente:** Suscripción mensual por cada comunidad conectada o por individuo/empresa que desee usar la opción de generación.
 
 ### Proyección en el primer año de operación
 
 *Suponiendo una suscripción de $150,000 pesos*:
 
-| Mes | Ventas Estimados (Clientes) | Ingresos (COP) | Egresos (COP) | Total Neto Mensual (COP) | Balance Acumulado (COP) |
+| Mes | Ventas Estimados (Clientes) | Ingresos | Egresos | Total Neto Mensual | Balance Acumulado |
 | :-: | :-------------------------: | :-------------: | :------------: | :----------------------: | :-----------------------: |
 |   **Inicio** |                           |                 |                |                          | **-$ 26,100,000** |
 | 1   | 2                           | $ 300,000       | $ 572,000      | -$ 272,000               | -$ 26,372,000           |
@@ -87,14 +86,11 @@ Si hay eventos locales / virtuales sobre energía sostenible aplicada a la IA, s
 
 
 ## ⚖️Balance y punto de equilibrio
-
-- **Resumen Anual**:
-
-- **Punto de equilibrio operativo mensual:**
-
-- **Punto de equilibrio del proyecto:**
-
-- **Gráfica:**
+- **Resumen Anual**: El beneficio operativo anual se mantiene en $6,476,000 COP
+- **Punto de equilibrio operativo mensual:**Sigue siendo el Mes 3. Con 4 clientes, los ingresos del mes superan los egresos del mes
+- **Punto de equilibrio del proyecto:** Con el costo pre-operacional corregido de $26.1M COP, el Balance Acumulado al final del Año 1 es -$20,724,000 COP. La inversión inicial aún no se recupera en el primer año. Para recuperar la inversión inicial, se necesitarpan aprximadamente otros 18 meses, teniendo una proyección lineal lenta, por lo que es posible recuperar la inversión antes
+- **Gráfica:**  
+![image](https://github.com/user-attachments/assets/20d31dbc-161e-4f8b-b5ed-d14e1bba3300)
 
 
 # Protocolo de pruebas de usabilidad
