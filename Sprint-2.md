@@ -237,5 +237,5 @@ Preguntas de la prueba:
 Se realizaron 3 tests de software, todos hechos con selenium
 
 ## Test 1
-![image](https://github.com/user-attachments/assets/1e725a46-e544-45da-8892-b6ae67b513aa)  
-En este test se comprueba que el usuario puede interactuar efectivamente con las gráficas generadas en el modelo de generación de energía
+![image](https://github.com/user-attachments/assets/1e725a46-e544-45da-8892-b6ae67b513aa)    
+- **Descripción:**En este test se comprueba que el usuario puede interactuar efectivamente con las gráficas generadas en el modelo de generación de energía
