@@ -234,3 +234,8 @@ Preguntas de la prueba:
 
 
 # Pruebas automáticas de software
+Se realizaron 3 tests de software, todos hechos con selenium
+
+## Test 1
+![image](https://github.com/user-attachments/assets/1e0adcd7-ffcf-4828-9e7c-55de1392e985)  
+En este test se comprueba que el usuario puede interactuar efectivamente con las gráficas generadas en el modelo de generación de energía
