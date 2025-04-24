@@ -1,4 +1,6 @@
 # Ceremonias
+Aquí en este enlace dentro de la carpeta FOTOS se encuentra un carpeta llamada SPRINT 2 que corresponde a la carpeta de las ceremonias de esta entrega
+https://drive.google.com/drive/folders/1uxK8LWV7SKc7d9KTjW9Cz3CfeYHUoZ2-?usp=sharing
 
 # 📌Estrategias de marketing y ventas
 
