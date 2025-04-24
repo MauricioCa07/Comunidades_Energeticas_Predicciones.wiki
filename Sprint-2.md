@@ -125,7 +125,7 @@ Roles y Responsabilidades
 
 - 1 redactor: Operación de escritura y toma de información.
 
-- 2 moderadores: Guiar la prueba, proporcionar las instrucciones y solucionar dudad.
+- 2 moderadores: Guiar la prueba, proporcionar las instrucciones y solucionar dudas.
 
 - 1 logística: Control del espacio, ruido y de las herramientas (cronómetro, computadores, sillas y mesas).
 
