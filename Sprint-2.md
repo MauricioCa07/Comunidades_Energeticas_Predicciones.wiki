@@ -94,5 +94,140 @@ Si hay eventos locales / virtuales sobre energía sostenible aplicada a la IA, s
 
 
 # Protocolo de pruebas de usabilidad
+Nombre del Proyecto
+Aplicación Web de predicciones sobre consumo y generación de energía. 
+
+1. Objetivo Principal
+
+Crear modelos de machine learning para la predicción de valores futuros de variables relevantes para las Comunidades Sostenibles. Además, se desarrollará un módulo web para presentar las predicciones de manera clara, concisa y útil. El sistema buscará apoyar la toma de decisiones informada en temas de sostenibilidad mediante el análisis predictivo.
+
+2. Metodología
+
+Se llevó a cabo una prueba con cuatro usuarios en la biblioteca de la Universidad EAFIT. A cada participante se le asignaron tareas específicas dentro de la aplicación y se registraron métricas de facilidad, entendimiento, eficiencia, eficacia e innovación mediante el uso de una serie de preguntas, un redactor que cumpliera con anotar las respuestas dadas y un cronómetro para calcular las dos variables que dependían del tiempo.
+
+### Equipos y herramientas
+- Hoja de preguntas
+- 2 computadores
+- Cronómetro
+- Redactor
+
+Logística de la Prueba
+- Lugar: Centro Cultural Biblioteca Luis Echavarría Villegas
+- Fecha:  Mayo de 2025.
+- Hora: 
+> Preparación de la prueba: 1:30 p.m.
+
+> Inicio de la prueba con usuarios: 2:00 p.m.
+
+> Culminación de la prueba: 4:00pm.
+
+Roles y Responsabilidades
+
+- 1 redactor: Operación de escritura y toma de información.
+
+- 2 moderadores: Guiar la prueba, proporcionar las instrucciones y solucionar dudad.
+
+- 1 logística: Control del espacio, ruido y de las herramientas (cronómetro, computadores, sillas y mesas).
+
+- 4 usuarios finales: Participantes de la prueba.
+
+
+Muestra
+- 2 personas del común: Sin experiencia en el campo de la energía, pero con un entendimiento básico en aplicaciones web.
+- 2 conocedores y entusiastas del tema: Con conocimiento básico del entorno de energías y con entendimiento medio del tema.
+
+
+Flujo de Actividades de una Sesión:
+
+- Preparación del equipo y revisión técnica.
+
+- Contextualización del usuario: Explicación del propósito del estudio y lo que se buscaba hallar.
+
+- Instrucciones generales sobre la prueba.
+
+- Firma del consentimiento informado.
+
+Ejecución de la sesión:
+- Asignación de tareas mediante las preguntas.
+- Observación, escritura y registro de métricas.
+- Aplicación de preguntas durante y después de la prueba.
+
+Entrega de incentivo/retribución.
+
+Agradecimiento y cierre.
+
+### Hipótesis, Tareas y Preguntas
+
+Hipótesis #1: Comprensión Clara y Útil de las Predicciones de Consumo.
+
+Al diseñar el módulo web para que presente las predicciones de consumo energético de forma clara, concisa e intuitiva (usando gráficos interactivos y resúmenes), esperamos que los usuarios interpreten correctamente las tendencias futuras sin ambigüedad (eficacia) y accedan a la información relevante rápidamente (eficiencia). Esto facilitará la toma de decisiones informadas para optimizar la gestión del consumo energético en las Comunidades Sostenibles.
+
+Preguntas previas
+
+1. ¿Cómo consulta actualmente la predicción de generación de energía solar (si lo hace)?
+
+2. Si existiera una aplicación web para visualizar esta información, ¿qué datos cree que debería mostrar?
+
+Tarea #1
+
+Escenario: Usted trabaja en una empresa que desea anticipar la generación de energía para optimizar el uso de esta. Debe consultar la predicción de energía generada para el día actual usando la aplicación.
+
+Instrucción: Ingrese a la aplicación y consulte la predicción de energía del día actual. Interprete los datos que aparecen visualmente (por ejemplo, gráficos de líneas, barras o tablas).
+
+Preguntas posteriores
+
+1. ¿Encontró fácilmente la información de la predicción de energía para ese día?
+
+2. ¿Tuvo dificultades interpretando la gráfica o localizando la información? ¿Cuáles?
+
+Criterios de Evaluación
+
+- Éxito funcional basándonos en facilidad y entendimiento: 3 de 4 usuarios logran encontrar correctamente la predicción.
+
+- Eficacia: 3 de 4 usuarios lo hacen en un tiempo entre 30s y 50s.
+
+
+Hipótesis #2: Planificación Óptima basada en Predicciones de Generación.
+
+Un módulo web que destaque visualmente picos, valles y posibles excedentes de generación (mediante comparativas generación-consumo o umbrales de alta producción) facilitará la identificación precisa y veloz de los momentos ideales para maximizar el autoconsumo o gestionar excedentes, lo que consecuentemente optimizará la planificación estratégica del uso de la energía generada por la comunidad, impulsando así la sostenibilidad y disminuyendo la dependencia de fuentes externas.
+
+Preguntas previas
+
+1. ¿Ha comparado antes el consumo energético con la generación solar? ¿Cómo lo hizo?
+
+2. ¿Qué le gustaría ver en una aplicación web para entender esa comparación?
+
+
+Tarea #2
+
+Escenario: Quiere validar si los datos recolectados del lugar están usando eficientemente la energía solar. Para ello, se necesita comparar el consumo real y la generación solar predicha en el día actual.
+
+Instrucción: Utilice la aplicación para visualizar ambos datos (consumo vs. predicción solar) y determine si el consumo fue mayor o menor que lo generado ese día.
+
+Preguntas posteriores
+
+1. ¿Pudo ver en un mismo lugar o gráfico ambas métricas?
+
+2. ¿Le pareció claro cuál valor era la predicción y cuál el consumo? ¿Dónde se confundió?
+
+Criterios de Evaluación
+
+- Éxito funcional: 3 de 4 usuarios logran hacer correctamente la comparación.
+
+- Claridad de la interfaz: 3 de 4 usuarios entienden la diferencia entre ambos valores sin ayuda adicional.
+
+
+Preguntas de la prueba: 
+
+1. Facilidad de uso: ¿Qué tan fácil le pareció completar la tarea encomendada? (Escala de 1 a 5, donde 1 = Muy difícil y 5 = Muy fácil).
+
+2. Entendimiento: ¿Entendió claramente qué debía hacer en cada paso de la tarea? (Responda Sí / No + ¿Qué parte le causó confusión?).
+
+3. Eficiencia: ¿Cuánto tiempo cree que tardó en completar la tarea? ¿Le pareció un tiempo razonable? (Esta pregunta se compara con el tiempo real medido por cronómetro).
+
+4. Eficacia: ¿Logró completar correctamente la tarea? ¿Sintió que necesitaba ayuda para hacerlo? (Responda Sí / No).
+
+5. Innovación / Valor percibido: ¿Le pareció novedosa o diferente esta aplicación comparada con otras herramientas similares? ¿Qué le llamó la atención?
+
 
 # Pruebas automáticas de software
