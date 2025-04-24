@@ -275,4 +275,35 @@ Esta prueba automatizada usa Selenium WebDriver para validar que, al ingresar al
 ![image](https://github.com/user-attachments/assets/e5f38bf6-b2fb-4a13-8eec-0ac5d96c7a8b)
 
 
-## Test 3 . 
+## Test 3 . Validación del formato numérico (kWh) en métricas del dashboard energético.
+
+### Descripción:
+Prueba automatizada que utiliza Selenium WebDriver para verificar que los valores de *Consumo Promedio* y *Predicción Promedio* en el dashboard energético se muestren en el formato correcto: **número (opcionalmente decimal) + "kWh"**. Se accede a la aplicación local (`http://localhost:5173/`), se navega al dashboard energético, y se valida que los valores cumplan con el patrón esperado.  
+
+
+### Objetivos de la prueba:  
+1. Dar click en el botón **Energía** y navegar en el dashboard.  
+2. Verificar la presencia y visibilidad de:  
+   - Elementos *Consumo Promedio* y *Predicción Promedio*.  
+3. Validar que ambos valores:  
+   - Contengan un **número** (entero o decimal).  
+   - Incluyan la unidad **"kWh"** (con espacio opcional).  
+
+
+### Resultados esperados:
+- Carga exitosa del dashboard tras click en **Energía** (sin errores en navegación).  
+- Ambos elementos (*Consumo* y *Predicción*) visibles dentro de **20 segundos**.  
+- Formato numérico correcto en ambos valores (ej: `24.5 kWh`, `28kWh`).  
+- Impresión de mensajes descriptivos en consola:  
+  - Formato correcto para ambos valores.  
+  - Mensaje final: *"Prueba completada exitosamente"*.  
+- **En caso de fallo**:  
+  - Captura de pantalla (`error_dashboard.png`).  
+  - Mensaje claro indicando qué valor falló.  
+
+### Resultados actuales (exitosos):
+
+![image](https://github.com/user-attachments/assets/06e5ca4f-9119-43ea-8388-40da56518f7c)
+
+
+
