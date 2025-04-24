@@ -235,6 +235,19 @@ Preguntas de la prueba:
 
 # Pruebas automáticas de software
 
+## Test 1 . Verificación automatizada de la interacción del usuario con la interfaz
+
+Prueba automatizada que utiliza Selenium WebDriver para simular interacciones reales del usuario con la interfaz, asegurando que los clicks en las pestañas y visualización de componentes funcionen correctamente.
+
+### Objetivos de la prueba:
+1. Hacer click en pestañas alternativas y confirmar que se activan correctamente.
+2. Asegurar que la interfaz refleje los cambios tras cada interacción (contenido actualizado).
+3. Validar tiempos de respuesta y ausencia de errores durante las acciones.
+
+### Resultados actuales (exitosos):
+
+![image](https://github.com/user-attachments/assets/735004d1-7e0d-4b5c-b81a-ca9ec205aaa2)
+
 ## Test 2. Verificación automatizada de la tabla de predicciones energéticas en el dashboard
 
 ### Descripción:
@@ -257,7 +270,9 @@ Esta prueba automatizada usa Selenium WebDriver para validar que, al ingresar al
 - Los valores de consumo energético para cada bloque tienen **formato numérico correcto** (por ejemplo: `22.5`, `37`, `28.32`, etc.).
 - Al final, se imprime un mensaje indicando que la prueba fue **completada exitosamente**.
 
-
 ### Resultados actuales (exitosos):
 
 ![image](https://github.com/user-attachments/assets/e5f38bf6-b2fb-4a13-8eec-0ac5d96c7a8b)
+
+
+## Test 3 . 
