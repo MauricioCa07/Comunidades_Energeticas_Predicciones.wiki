@@ -293,7 +293,7 @@ Prueba automatizada que utiliza Selenium WebDriver para verificar que los valore
 ### Resultados esperados:
 - Carga exitosa del dashboard tras click en **Energía** (sin errores en navegación).  
 - Ambos elementos (*Consumo* y *Predicción*) visibles dentro de **20 segundos**.  
-- Formato numérico correcto en ambos valores (ej: `24.5 kWh`, `28kWh`).  
+- Formato numérico correcto en ambos valores (ej: `24.5 kWh`, `28 kWh`).  
 - Impresión de mensajes descriptivos en consola:  
   - Formato correcto para ambos valores.  
   - Mensaje final: *"Prueba completada exitosamente"*.  
