@@ -251,7 +251,7 @@ Prueba automatizada que utiliza Selenium WebDriver para simular interacciones re
 ## Test 2. Verificación automatizada de la tabla de predicciones energéticas en el dashboard
 
 ### Descripción:
-Esta prueba automatizada usa Selenium WebDriver para validar que, al ingresar al dashboard energético desde la aplicación web local, se muestra correctamente una tabla con predicciones de consumo energético divididas en bloques de 3 horas. Se comprueba la presencia de los bloques horarios esperados, el número de filas, y que el formato de los valores de consumo sea numérico.
+Esta prueba automatizada usa Selenium WebDriver para validar que, al ingresar al dashboard energético desde la aplicación web local, se muestra correctamente una tabla con predicciones de consumo energético divididas en bloques de 3 horas. Se comprueba la presencia de los bloques horarios esperados, el número de filas y que el formato de los valores de consumo sea numérico.
 
 ### Objetivos de la prueba:
 1. Acceder a la aplicación desde `http://localhost:5173/`.
@@ -278,7 +278,7 @@ Esta prueba automatizada usa Selenium WebDriver para validar que, al ingresar al
 ## Test 3 . Validación del formato numérico (kWh) en métricas del dashboard energético.
 
 ### Descripción:
-Prueba automatizada que utiliza Selenium WebDriver para verificar que los valores de *Consumo Promedio* y *Predicción Promedio* en el dashboard energético se muestren en el formato correcto: **número (opcionalmente decimal) + "kWh"**. Se accede a la aplicación local (`http://localhost:5173/`), se navega al dashboard energético, y se valida que los valores cumplan con el patrón esperado.  
+Prueba automatizada que utiliza Selenium WebDriver para verificar que los valores de *Consumo Promedio* y *Predicción Promedio* en el dashboard energético se muestren en el formato correcto: **número (opcionalmente decimal) + "kWh"**. Se accede a la aplicación local (`http://localhost:5173/`), se navega al dashboard energético y se valida que los valores cumplan con el patrón esperado.  
 
 
 ### Objetivos de la prueba:  
