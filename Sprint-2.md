@@ -287,7 +287,7 @@ Prueba automatizada que utiliza Selenium WebDriver para verificar que los valore
    - Elementos *Consumo Promedio* y *Predicción Promedio*.  
 3. Validar que ambos valores:  
    - Contengan un **número** (entero o decimal).  
-   - Incluyan la unidad **"kWh"** (con espacio opcional).  
+   - Incluyan la unidad **"kWh"** al final.  
 
 
 ### Resultados esperados:
