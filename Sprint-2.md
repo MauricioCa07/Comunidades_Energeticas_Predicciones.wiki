@@ -234,12 +234,30 @@ Preguntas de la prueba:
 
 
 # Pruebas automáticas de software
-Se realizaron 3 tests de software, todos hechos con selenium
 
-## Test 1
-![image](https://github.com/user-attachments/assets/1e725a46-e544-45da-8892-b6ae67b513aa)    
-- **Descripción:** En este test se comprueba que el usuario puede interactuar efectivamente con las gráficas generadas en el modelo de generación de energía  
+## Test 2. Verificación automatizada de la tabla de predicciones energéticas en el dashboard
 
-## Test 2
+### Descripción:
+Esta prueba automatizada usa Selenium WebDriver para validar que, al ingresar al dashboard energético desde la aplicación web local, se muestra correctamente una tabla con predicciones de consumo energético divididas en bloques de 3 horas. Se comprueba la presencia de los bloques horarios esperados, el número de filas, y que el formato de los valores de consumo sea numérico.
 
-## Test 3
+### Objetivos de la prueba:
+1. Acceder a la aplicación desde `http://localhost:5173/`.
+2. Hacer click en el botón de **Energía** para navegar al dashboard correspondiente.
+3. Esperar a que la sección del dashboard y la tabla de predicciones estén visibles.
+4. Verificar que:
+   - La tabla contenga **exactamente 8 filas**.
+   - Los bloques horarios mostrados sean: `00:00`, `03:00`, `06:00`, `09:00`, `12:00`, `15:00`, `18:00`, `21:00`.
+   - Cada bloque contenga un valor de consumo en **formato numérico válido**.
+
+### Resultados esperados:
+- La aplicación carga correctamente el dashboard energético sin errores.
+- Se encuentra y se hace click en el botón de **Energía** sin fallas.
+- Se visualiza la tabla con exactamente **8 filas** correspondientes a los bloques horarios.
+- Todos los **bloques horarios esperados están presentes**, sin bloques faltantes ni adicionales.
+- Los valores de consumo energético para cada bloque tienen **formato numérico correcto** (por ejemplo: `22.5`, `37`, `28.32`, etc.).
+- Al final, se imprime un mensaje indicando que la prueba fue **completada exitosamente**.
+
+
+### Resultados actuales (exitosos):
+
+![image](https://github.com/user-attachments/assets/e5f38bf6-b2fb-4a13-8eec-0ac5d96c7a8b)
