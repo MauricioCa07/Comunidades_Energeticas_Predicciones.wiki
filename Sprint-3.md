@@ -14,8 +14,5 @@ Encargada: Katheryn - utilizar códigos para la creación de estos (uno por func
 Encargado: Sebastian - generacion  
 Encargado: Mauro - Consumo
 
-# 📌 Despliegue de la aplicación y funcionalidad
-Encargados: Valentina
-
-# 📌 Despliegue de la entrega pasada (si es posible)
+# 📌 Despliegue de la entrega pasada (agregar modulos de IA para no desplegar dos veces)
 Encargada: Katheryn
