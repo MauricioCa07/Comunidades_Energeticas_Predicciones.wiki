@@ -11,7 +11,7 @@ Encargada: Valentina (mostrar las pruebas ya hechas, comunicar los resultados a 
 Encargada: Katheryn - utilizar códigos para la creación de estos (uno por funcionalidad)
 
 # 📌 Manual de Usuario
-Encargado: Sebastian - generacion
+Encargado: Sebastian - generacion  
 Encargado: Mauro - Consumo
 
 # 📌 Despliegue de la aplicación y funcionalidad
