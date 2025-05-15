@@ -174,6 +174,30 @@ Se debería comparar con una tasa de descuento, pero esta no se   ha calculado, 
 # 📌 Resultados pruebas automáticas
 
 Se realizaron pruebas automatizadas para evaluar el cumplimiento de los criterios de aceptación de las funcionalidades.
+Las pruebas fueron realizadas con Playwright + pytest, en entorno Python 3.11. Todo el código de pruebas está en la carpeta pruebas_automatizadas. 
+
+Resumen de Casos de Prueba
+
+| Test                                | Vista   | Descripción                                                                   | Resultado esperado                   | Resultado obtenido                                   |
+|-------------------------------------|---------|-------------------------------------------------------------------------------|--------------------------------------|------------------------------------------------------|
+| `test_RF_300.py`        | Clima   | Verifica que la gráfica se actualiza en menos de 2s tras cambiar el intervalo |  Gráfica cambia en tiempo menor o igual a 2 segundos.|  La gráfica se actualizó en menos de 2 segundos.       |
+| `test_RF_103.py` | Energía | Verifica que se puede exportar en `.csv` o `.pdf`                             |  Archivo `.csv` o `.pdf` descargado.  |  No se descargó en el formato esperado.            |
+| `test_RF_105.py`           | Energía | Valida que la tabla tiene 8 filas y formato correcto                          |  Tabla con datos válidos            | 8 filas validadas, con formato hora y dos decimales para cada valor presentado.  |
+| `test_RF_302.py`                  | Energía | Verifica que el nuevo botón exporta en `.xlsx`                                |  Archivo `.xlsx` descargado         |  Archivo descargado en el formato esperado.           |
+
+Ejemplo detallado: `test_RF_105.py` - Validación de la tabla de predicción.
+
+![image](https://github.com/user-attachments/assets/cf907002-7bfa-4cbf-8c4f-5753749db3ca)
+
+Para pasar el test:
+La tabla table.prediction-table debe tener 8 filas.
+Debe tener formatos validados de:
+Hora: HH:MM y Valor: número decimal con dos decimales (ej. 32.56)
+
+Ejemplo de resultado obtenido: prueba exitosa en 24.73s.
+
+![image](https://github.com/user-attachments/assets/cfb33582-b092-4210-825e-a3b28db8960a)
+
 
 # 📌 Manual de Usuario
 
