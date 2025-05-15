@@ -5,7 +5,76 @@ Encargado: Sebastián
 Encargado: Mauro
 
 # 📌 Resultados pruebas de Usabilidad
-Encargada: Valentina (mostrar las pruebas ya hechas, comunicar los resultados a sebas y mauro para integrarlas en sus modelos)
+# Resultados de Encuesta de Usuarios
+
+## Usuario 1 (Persona del común)
+**Nivel de conocimiento**: Básico  
+- **Facilidad de uso**: 4 - Fue bastante sencillo, aunque la gráfica inicialmente no era clara.  
+- **Entendimiento**: Sí, aunque me confundí un poco al principio con la ubicación del gráfico.  
+- **Eficiencia**: Creo que alrededor de 40 segundos, razonable.  
+- **Eficacia**: Sí, pude completarla sin ayuda.  
+- **Innovación / Valor percibido**: Sí, me pareció diferente el enfoque visual comparado con otras aplicaciones.
+
+---
+
+## Usuario 2 (Persona del común)
+**Nivel de conocimiento**: Básico  
+- **Facilidad de uso**: 3 - La navegación era un poco confusa al inicio.  
+- **Entendimiento**: No, tuve dudas sobre cuál era el valor real y cuál la predicción.  
+- **Eficiencia**: Un minuto aproximadamente, sentí que fue más de lo esperado.  
+- **Eficacia**: Sí, aunque necesité una pequeña aclaración al inicio.  
+- **Innovación / Valor percibido**: La gráfica comparativa fue interesante y novedosa para mí.
+
+---
+
+## Usuario 3 (Entusiasta del tema)
+**Nivel de conocimiento**: Medio  
+- **Facilidad de uso**: 5 - Muy fácil, intuitiva desde el inicio.  
+- **Entendimiento**: Sí, fue claro desde el comienzo.  
+- **Eficiencia**: 30 segundos, me pareció un tiempo muy razonable.  
+- **Eficacia**: Sí, sin ninguna dificultad.  
+- **Innovación / Valor percibido**: Sí, especialmente la claridad en la presentación de los datos.
+
+---
+
+## Usuario 4 (Entusiasta del tema)
+**Nivel de conocimiento**: Medio  
+- **Facilidad de uso**: 4 - Bastante simple, pero podría mejorar la claridad del gráfico.  
+- **Entendimiento**: Sí, aunque el gráfico podía ser más explícito.  
+- **Eficiencia**: 45 segundos, apropiado.  
+- **Eficacia**: Sí, lo logré por mi cuenta.  
+- **Innovación / Valor percibido**: Interesante el formato visual, pero podría ser más detallado.
+
+---
+
+## Usuario 5 (Estudiante universitario)
+**Nivel de conocimiento**: Básico  
+- **Facilidad de uso**: 3 - Interfaz algo confusa, tardé un poco en ubicar la información.  
+- **Entendimiento**: Sí, aunque fue confuso interpretar las barras inicialmente.  
+- **Eficiencia**: Aproximadamente 55 segundos, me pareció algo largo.  
+- **Eficacia**: Sí, necesité ayuda al comienzo para entender qué representaba cada valor.  
+- **Innovación / Valor percibido**: Visualmente atractivo, pero requiere mejorar la intuitividad.
+
+---
+
+## Usuario 6 (Experto en Energías Renovables)
+**Nivel de conocimiento**: Avanzado  
+- **Facilidad de uso**: 5 - Muy sencilla y directa al punto.  
+- **Entendimiento**: Sí, sin problemas en entender qué hacer.  
+- **Eficiencia**: 25 segundos, excelente tiempo.  
+- **Eficacia**: Sí, todo claro desde el principio.  
+- **Innovación / Valor percibido**: Muy innovador, la claridad de los datos facilita la planificación estratégica.
+
+---
+
+## Usuario 7 (Experto en Energías Renovables)
+**Nivel de conocimiento**: Alto  
+- **Facilidad de uso**: 4 - Fácil, aunque la representación gráfica puede ser optimizada.  
+- **Entendimiento**: Sí, con ligera duda al distinguir datos en las gráficas.  
+- **Eficiencia**: 40 segundos, bastante bien.  
+- **Eficacia**: Sí, sin necesidad de ayuda.  
+- **Innovación / Valor percibido**: Interesante el uso de predicciones visuales claras y comparativas.
+
 
 # 📌 Resultados pruebas automáticas
 Encargada: Katheryn - utilizar códigos para la creación de estos (uno por funcionalidad)
