@@ -9,8 +9,8 @@ https://drive.google.com/drive/folders/1uxK8LWV7SKc7d9KTjW9Cz3CfeYHUoZ2-?usp=sha
 * Identificación exhaustiva de posibles riesgos:Técnicos: Fallo en la precisión de los modelos.Dificultades de integración con sistemas energéticos existentes. Mercado:Baja adopción por parte de usuarios o comunidades. Aparición de soluciones competidoras más maduras. Operacionales: Interrupciones en el servicio de hosting o problemas con la infraestructura cloud. Financieros: Costos operativos más altos de lo esperado. Dificultades para conseguir financiación a largo plazo.
 * Evaluación de la probabilidad e impacto de cada riesgo:  Fallo del modelo: Medio. Interrupciones en el servicio de hosting: bajo. Baja adopción: medio
 ### Estrategias de Contingencia:
-* Pertinencia y efectividad de las estrategias propuestas: Las estrategias propuestas están diseñadas para mitigar los riesgos específicos identificados (ej: Monitoreo continuo de precisión para el riesgo de fallo del modelo, API flexible para el riesgo de integración, etc.).  
-* Planes de acción concretos para mitigar los riesgos identificados: Para cada riesgo, detallé acciones específicas que el equipo puede tomar para prevenir o manejar la situación (ej: Automatizar reentrenamiento, ofrecer soporte técnico, desarrollar materiales educativos, monitorear costos cloud, etc.).
+* Pertinencia y efectividad de las estrategias propuestas: 
+* Planes de acción concretos para mitigar los riesgos identificados: 
 ## ✅Viabilidad del proyecto y conclusiones
 
 # 📌 Backlog actualizado
