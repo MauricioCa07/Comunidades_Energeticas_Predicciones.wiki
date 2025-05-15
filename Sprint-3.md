@@ -6,7 +6,7 @@ https://drive.google.com/drive/folders/1uxK8LWV7SKc7d9KTjW9Cz3CfeYHUoZ2-?usp=sha
 # 📌 Plan de Negocios  
 ## ⚖️ Riesgos y Contingencias
 ### Análisis de Riesgos:  
-* Identificación exhaustiva de posibles riesgos:  (Fallo en precisión de modelos, Dificultades de integración, Baja adopción, Competencia, Cambios regulatorios, Interrupciones en hosting, Problemas de datos, Costos operativos, Dificultad para financiar).  
+* Identificación exhaustiva de posibles riesgos:Técnicos: Fallo en la precisión de los modelos.Dificultades de integración con sistemas energéticos existentes. Mercado:Baja adopción por parte de usuarios o comunidades. Aparición de soluciones competidoras más maduras. Operacionales: Interrupciones en el servicio de hosting o problemas con la infraestructura cloud. Financieros: Costos operativos más altos de lo esperado. Dificultades para conseguir financiación a largo plazo.
 * Evaluación de la probabilidad e impacto de cada riesgo:  (Alta, Media, Baja) y un impacto (Alto, Medio, Bajo).
 ### Estrategias de Contingencia:
 * Pertinencia y efectividad de las estrategias propuestas: Las estrategias propuestas están diseñadas para mitigar los riesgos específicos identificados (ej: Monitoreo continuo de precisión para el riesgo de fallo del modelo, API flexible para el riesgo de integración, etc.).  
