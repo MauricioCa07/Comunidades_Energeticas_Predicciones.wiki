@@ -4,7 +4,13 @@ Aquí en este enlace dentro de la carpeta FOTOS se encuentra una carpeta llamada
 https://drive.google.com/drive/folders/1uxK8LWV7SKc7d9KTjW9Cz3CfeYHUoZ2-?usp=sharing
 
 # 📌 Plan de Negocios  
-Encargado: Sebastián
+⚖️ Riesgos y Contingencias
+- Análisis de Riesgos:  
+* Identificación exhaustiva de posibles riesgos: Listé riesgos técnicos, de mercado, operacionales y financieros específicos para tu proyecto de IA en comunidades energéticas (Fallo en precisión de modelos, Dificultades de integración, Baja adopción, Competencia, Cambios regulatorios, Interrupciones en hosting, Problemas de datos, Costos operativos, Dificultad para financiar).  
+* Evaluación de la probabilidad e impacto de cada riesgo: Para cada riesgo identificado, asigné una probabilidad (Alta, Media, Baja) y un impacto (Alto, Medio, Bajo).
+- Estrategias de Contingencia:
+* Pertinencia y efectividad de las estrategias propuestas: Las estrategias propuestas están diseñadas para mitigar los riesgos específicos identificados (ej: Monitoreo continuo de precisión para el riesgo de fallo del modelo, API flexible para el riesgo de integración, etc.).  
+* Planes de acción concretos para mitigar los riesgos identificados: Para cada riesgo, detallé acciones específicas que el equipo puede tomar para prevenir o manejar la situación (ej: Automatizar reentrenamiento, ofrecer soporte técnico, desarrollar materiales educativos, monitorear costos cloud, etc.).
 
 # 📌 Backlog actualizado
 ![image](https://github.com/user-attachments/assets/5eb022c8-c3de-4674-8b68-0eed7fe5773e)
