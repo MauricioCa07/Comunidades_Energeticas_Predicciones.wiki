@@ -160,6 +160,3 @@ También incluye un **desglose por horas** de la predicción realizada, permitie
 
 Este apartado ofrece herramientas para **analizar tu consumo energético en bloques horarios específicos**. Al final, encontrarás una tabla que resume y analiza las **variables globales más relevantes**, facilitando así la toma de decisiones informadas y estratégicas.
 
-
-# 📌 Despliegue de la entrega pasada (agregar modulos de IA para no desplegar dos veces)
-Encargada: Katheryn
