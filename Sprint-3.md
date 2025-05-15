@@ -11,6 +11,7 @@ https://drive.google.com/drive/folders/1uxK8LWV7SKc7d9KTjW9Cz3CfeYHUoZ2-?usp=sha
 ### Estrategias de Contingencia:
 * Pertinencia y efectividad de las estrategias propuestas: Las estrategias propuestas están diseñadas para mitigar los riesgos específicos identificados (ej: Monitoreo continuo de precisión para el riesgo de fallo del modelo, API flexible para el riesgo de integración, etc.).  
 * Planes de acción concretos para mitigar los riesgos identificados: Para cada riesgo, detallé acciones específicas que el equipo puede tomar para prevenir o manejar la situación (ej: Automatizar reentrenamiento, ofrecer soporte técnico, desarrollar materiales educativos, monitorear costos cloud, etc.).
+## ✅Viabilidad del proyecto y conclusiones
 
 # 📌 Backlog actualizado
 ![image](https://github.com/user-attachments/assets/5eb022c8-c3de-4674-8b68-0eed7fe5773e)
