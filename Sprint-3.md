@@ -7,7 +7,9 @@ https://drive.google.com/drive/folders/1uxK8LWV7SKc7d9KTjW9Cz3CfeYHUoZ2-?usp=sha
 Encargado: Sebastián
 
 # 📌 Backlog actualizado
-Encargado: Mauro
+
+![image](https://github.com/user-attachments/assets/abbe1634-f641-4647-992f-5dc889e89262)
+
 
 # 📌 Resultados pruebas de Usabilidad
 # Resultados de Encuesta de Usuarios
