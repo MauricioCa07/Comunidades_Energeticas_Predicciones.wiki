@@ -239,7 +239,8 @@ Se debería comparar con una tasa de descuento, pero esta no se   ha calculado, 
 
 
 # 📌 Resultados pruebas automáticas
-Encargada: Katheryn - utilizar códigos para la creación de estos (uno por funcionalidad)
+
+Se realizaron pruebas automatizadas para evaluar el cumplimiento de los criterios de aceptación de las funcionalidades.
 
 # 📌 Manual de Usuario
 
