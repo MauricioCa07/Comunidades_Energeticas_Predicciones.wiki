@@ -12,6 +12,153 @@ https://drive.google.com/drive/folders/1uxK8LWV7SKc7d9KTjW9Cz3CfeYHUoZ2-?usp=sha
 * Pertinencia y efectividad de las estrategias propuestas: 
 * Planes de acción concretos para mitigar los riesgos identificados: 
 ## ✅Viabilidad del proyecto y conclusiones
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/usuario/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/usuario/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{text-align:center;
+	vertical-align:middle;}
+.xl66
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;}
+.xl67
+	{font-weight:700;
+	mso-number-format:"\0022$\0022\\ \#\,\#\#0\;\[Red\]\\-\0022$\0022\\ \#\,\#\#0";
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:yellow;
+	mso-pattern:black none;}
+.xl68
+	{text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;}
+.xl69
+	{mso-number-format:"\0022$\0022\\ \#\,\#\#0\;\[Red\]\\-\0022$\0022\\ \#\,\#\#0";
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:yellow;
+	mso-pattern:black none;}
+.xl70
+	{mso-number-format:"\0022$\0022\\ \#\,\#\#0\.00\;\[Red\]\\-\0022$\0022\\ \#\,\#\#0\.00";
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;}
+.xl71
+	{mso-number-format:"\0022$\0022\\ \#\,\#\#0\.00\;\[Red\]\\-\0022$\0022\\ \#\,\#\#0\.00";
+	text-align:center;
+	vertical-align:middle;}
+.xl72
+	{color:red;
+	mso-number-format:"\0022$\0022\\ \#\,\#\#0\;\[Red\]\\-\0022$\0022\\ \#\,\#\#0";
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;}
+.xl73
+	{mso-number-format:"\0022$\0022\\ \#\,\#\#0\;\[Red\]\\-\0022$\0022\\ \#\,\#\#0";
+	text-align:center;
+	vertical-align:middle;}
+.xl74
+	{mso-number-format:Percent;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;}
+.xl75
+	{mso-number-format:"\#\,\#\#0";
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;}
+.xl76
+	{text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+Mes | Ventas   Estimados (Clientes) | Ingresos | Egresos | Total Neto   Mensual | Balance   Acumulado |   |   |   |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Inicio |   |   |   |   | -$ 26,100,000 |   |   |   |   |   |   |   |  
+1 | 2 | $ 300.000,00 | $ 572,00 | -$ 272.000 | -$ 26,372,000 |   |   |   |   |   |   |   |  
+2 | 2 | $ 300,00 | $ 572,00 | $ 16.000 | -$ 26,644,000 |   |   |   |   |   |   |   |  
+3 | 4 | $ 600,00 | $ 584,00 | $ 16.000 | -$ 26,628,000 |   |   |   |   |   |   |   |  
+4 | 4 | $ 600,00 | $ 584,00 | $ 304.000 | -$ 26,612,000 |   |   |   |   |   |   |   |  
+5 | 6 | $ 900,00 | $ 596,00 | $ 304.000 | -$ 26,308,000 |   |   |   |   |   |   |   |  
+6 | 6 | $ 900,00 | $ 596,00 | $ 592.000 | -$ 26,004,000 |   |   |   |   |   |   |   |  
+7 | 8 | $ 1,200,000 | $ 608,00 | $ 592.000 | -$ 25,412,000 |   |   |   |   |   |   |   |  
+8 | 8 | $ 1,200,000 | $ 608,00 | $ 880.000 | -$ 24,820,000 |   |   |   |   |   |   |   |  
+9 | 10 | $ 1,500,000 | $ 620,00 | $ 880.000 | -$ 23,940,000 |   |   |   |   |   |   |   |  
+10 | 10 | $ 1,500,000 | $ 620,00 | $ 1.168.000 | -$ 23,060,000 |   |   |   |   |   |   |   |  
+11 | 12 | $ 1,800,000 | $ 632,00 | $ 1.168.000 | -$ 21,892,000 |   |   |   |   |   |   |   |  
+12 | 12 | $ 1,800,000 | $ 632,00 | $ 1.168.000 | -$ 20,724,000 |   |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |   |   |   |   |   |   |  
+Periodos | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12
+FC | -$ 26.100.000 | -$ 272.000,00 | $ 16.000,00 | $ 16.000,00 | $ 304.000,00 | $ 304.000,00 | $ 592.000,00 | $ 592.000,00 | $ 880.000,00 | $ 880.000,00 | $ 1.168.000,00 | $ 1.168.000,00 | $ 1.168.000,00
+  |   |   |   |   |   |   |   |   |   |   |   |   |  
+  | Mensual | Anual |   |   |   |   |   |   |   |   |   |   |  
+TIR | -13,07% | -81,38% |   |   |   |   |   |   |   |   |   |   |  
+Se debería comparar con una tasa de descuento, pero esta no se   ha calculado, y tampoco es necesario porque la rentabilidad del proyecto es   negativa. |   |   |   |   |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |   |   |   |  
+
+
+
+</body>
+
+</html>
+
 
 # 📌 Backlog actualizado
 ![image](https://github.com/user-attachments/assets/5eb022c8-c3de-4674-8b68-0eed7fe5773e)
