@@ -198,6 +198,10 @@ Ejemplo de resultado obtenido: prueba exitosa en 24.73s.
 
 ![image](https://github.com/user-attachments/assets/cfb33582-b092-4210-825e-a3b28db8960a)
 
+Ejemplo de resultado obtenido: `test_tooltips_Energía.py` - Validación de tooltips.
+
+![image](https://github.com/user-attachments/assets/dc8f0eb4-ff44-4bd0-8cf5-3151feaa3181)
+
 
 # 📌 Manual de Usuario
 
