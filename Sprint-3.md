@@ -178,12 +178,14 @@ Las pruebas fueron realizadas con Playwright + pytest, en entorno Python 3.11. T
 
 Resumen de Casos de Prueba
 
-| Test                                | Vista   | Descripción                                                                   | Resultado esperado                   | Resultado obtenido                                   |
-|-------------------------------------|---------|-------------------------------------------------------------------------------|--------------------------------------|------------------------------------------------------|
-| `test_RF_300.py`        | Clima   | Verifica que la gráfica se actualiza en menos de 2s tras cambiar el intervalo |  Gráfica cambia en tiempo menor o igual a 2 segundos.|  La gráfica se actualizó en menos de 2 segundos.       |
-| `test_RF_103.py` | Energía | Verifica que se puede exportar en `.csv` o `.pdf`                             |  Archivo `.csv` o `.pdf` descargado.  |  No se descargó en el formato esperado.            |
-| `test_RF_105.py`           | Energía | Valida que la tabla tiene 8 filas y formato correcto                          |  Tabla con datos válidos            | 8 filas validadas, con formato hora y dos decimales para cada valor presentado.  |
-| `test_RF_302.py`                  | Energía | Verifica que el nuevo botón exporta en `.xlsx`                                |  Archivo `.xlsx` descargado         |  Archivo descargado en el formato esperado.           |
+| Test                      | Vista   | Descripción                                                                   | Resultado esperado                                   | Resultado obtenido                                                              |
+|---------------------------|---------|--------------------------------------------------------------------------------|------------------------------------------------------|----------------------------------------------------------------------------------|
+| `test_RF_300.py`          | Clima   | Verifica que la gráfica se actualiza en menos de 2s tras cambiar el intervalo | Gráfica cambia en tiempo menor o igual a 2 segundos. | La gráfica se actualizó en menos de 2 segundos.                                 |
+| `test_RF_103.py`          | Energía | Verifica que se puede exportar en `.csv` o `.pdf`                             | Archivo `.csv` o `.pdf` descargado.                  | No se descargó en el formato esperado.                                          |
+| `test_RF_105.py`          | Energía | Valida que la tabla tiene 8 filas y formato correcto                          | Tabla con datos válidos                              | 8 filas validadas, con formato hora y dos decimales para cada valor presentado. |
+| `test_RF_302.py`          | Energía | Verifica que el nuevo botón exporta en `.xlsx`                                | Archivo `.xlsx` descargado                           | Archivo descargado en el formato esperado.                                      |
+| `test_tooltips_Energía.py`| Energía | Verifica que al pasar el cursor sobre el ícono ℹ️ se muestra un tooltip explicativo | Se muestra un tooltip por cada ícono de información. | Todos los tooltips se mostraron correctamente al hacer hover en cada vista.     |
+
 
 Ejemplo detallado: `test_RF_105.py` - Validación de la tabla de predicción.
 
