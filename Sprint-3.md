@@ -190,7 +190,8 @@ Periodos | FC |   |   | Mensual | Anual
 
 # 📌 Resultados pruebas de Usabilidad
 # Resultados de Encuesta de Usuarios
-##Usuario 1 (Persona del común)
+
+## Usuario 1 (Persona del común)
 Nivel de conocimiento: Básico
 * Facilidad de uso: 4 - Fue bastante sencillo, aunque la gráfica inicialmente no era clara. Me pareció que usar la página fue bastante fácil una vez ahondé más en ella. Al principio, me costó un poco entender dónde estaban los datos que necesitaba, porque hay muchas gráficas y números, como la de "Temperatura y Viento" o "Humedad y Precipitación", y no sabía bien a cuál prestarle atención para entender el consumo energético de la comunidad. Pero después de unos minutos explorando, logré ubicarme y encontrar lo que buscaba, como el "Consumo Promedio" y demás datos que me proporcionó la página web.
 * Entendimiento: Entendí el propósito de la página, que es ayudarnos a predecir cuánto vamos a consumir de energía y cómo aprovechar mejor la energía solar. Sin embargo, al principio me confundí porque no sabía si debía mirar primero la pestaña de "Predicción Meteorológica" o la de "Generación Solar". Por ejemplo, en la gráfica de "Consumo Energético Pronosticado", no entendía bien por qué había dos líneas (una verde y otra naranja). Luego me di cuenta de que una era el pronóstico y la otra el consumo real, pero creo que podrían explicarlo mejor para alguien como yo que no está muy familiarizado con estos temas.
