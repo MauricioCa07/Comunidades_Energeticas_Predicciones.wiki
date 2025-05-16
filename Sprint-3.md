@@ -198,6 +198,7 @@ Nivel de conocimiento: Básico
 * Eficiencia: Me tomó unos 40 segundos encontrar la información que necesitaba, como cuánto vamos a consumir de energía en las próximas horas. No está mal, pero creo que podría ser más rápido si las gráficas tuvieran etiquetas más claras o si hubiera una guía rápida para principiantes.
 * Eficacia: Sí, pude completarla sin ayuda. Al final sí logré entender cómo usar la página y ver el pronóstico de consumo energético para mi comunidad, como el dato de cuánto se va a consumir en las próximas 24 horas. No necesité pedir ayuda, aunque al principio me sentí un poco perdida.
 * Innovación / Valor percibido: Sí, me pareció diferente el enfoque visual comparado con otras aplicaciones. Me gustó mucho que tuviera tantas gráficas coloridas y que pudiera ver cómo el clima, como la temperatura o la humedad, afecta el consumo de energía. Nunca había usado una herramienta así para mi comunidad energética, y creo que puede ayudarnos a planificar mejor y ahorrar energía, ya que así podríamos reducir la factura de la luz y con ello reducir consumo, gastos y cambiar nuestra mentalidad.
+![image](https://github.com/user-attachments/assets/4805db9e-ca14-48ac-9f57-9fdc57d22fef)
 
 
 ## Usuario 2 (Persona del común)
@@ -211,6 +212,7 @@ Me tomó casi un minuto encontrar la información que quería, que era cuánto v
 * Eficacia: Sí, aunque necesité una pequeña aclaración al inicio.
 Sí pude usar la página al final, pero necesité que alguien me explicara un poco al principio qué significaban las líneas de las gráficas, como la diferencia entre todos los gráficos. Una vez que entendí eso, pude ver los valores con claridad, y eso me ayudó a comprender lo que debía hacer para planificar mejor el uso de la energía.
 * Innovación / Valor percibido: La gráfica comparativa fue interesante y novedosa para mí. Me pareció muy interesante que la página tuviera una gráfica comparativa entre lo que consumimos realmente y lo que se predice que vamos a consumir. Nunca había visto algo así en otras herramientas o nunca había oído hablar de algo así, y creo que puede ser muy útil para entender cómo mejorar nuestro uso de energía solar y ahorrar más.
+![image](https://github.com/user-attachments/assets/40343ff6-87e2-4a40-a379-3bc2d3295819)
 
 
 
