@@ -212,6 +212,7 @@ Me tomó casi un minuto encontrar la información que quería, que era cuánto v
 * Eficacia: Sí, aunque necesité una pequeña aclaración al inicio.
 Sí pude usar la página al final, pero necesité que alguien me explicara un poco al principio qué significaban las líneas de las gráficas, como la diferencia entre todos los gráficos. Una vez que entendí eso, pude ver los valores con claridad, y eso me ayudó a comprender lo que debía hacer para planificar mejor el uso de la energía.
 * Innovación / Valor percibido: La gráfica comparativa fue interesante y novedosa para mí. Me pareció muy interesante que la página tuviera una gráfica comparativa entre lo que consumimos realmente y lo que se predice que vamos a consumir. Nunca había visto algo así en otras herramientas o nunca había oído hablar de algo así, y creo que puede ser muy útil para entender cómo mejorar nuestro uso de energía solar y ahorrar más.
+
 ![image](https://github.com/user-attachments/assets/40343ff6-87e2-4a40-a379-3bc2d3295819)
 
 
