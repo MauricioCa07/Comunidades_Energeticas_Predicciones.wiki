@@ -198,6 +198,8 @@ Nivel de conocimiento: Básico
 * Eficiencia: Me tomó unos 40 segundos encontrar la información que necesitaba, como cuánto vamos a consumir de energía en las próximas horas. No está mal, pero creo que podría ser más rápido si las gráficas tuvieran etiquetas más claras o si hubiera una guía rápida para principiantes.
 * Eficacia: Sí, pude completarla sin ayuda. Al final sí logré entender cómo usar la página y ver el pronóstico de consumo energético para mi comunidad, como el dato de cuánto se va a consumir en las próximas 24 horas. No necesité pedir ayuda, aunque al principio me sentí un poco perdida.
 * Innovación / Valor percibido: Sí, me pareció diferente el enfoque visual comparado con otras aplicaciones. Me gustó mucho que tuviera tantas gráficas coloridas y que pudiera ver cómo el clima, como la temperatura o la humedad, afecta el consumo de energía. Nunca había usado una herramienta así para mi comunidad energética, y creo que puede ayudarnos a planificar mejor y ahorrar energía, ya que así podríamos reducir la factura de la luz y con ello reducir consumo, gastos y cambiar nuestra mentalidad.
+
+
 ![image](https://github.com/user-attachments/assets/4805db9e-ca14-48ac-9f57-9fdc57d22fef)
 
 
